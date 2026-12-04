@@ -28,6 +28,7 @@ test_*.py
 **/*backup*.sql
 
 # misc
+/NoGit/
 .DS_Store
 *.pem
 
@@ -71,5 +72,5 @@ node_modules/
 /backend/.local-postgres/
 /backend/cms-media/
 
-# Agent instructions and related files
-/AGENTS.md
+# Backups
+.local-postgres-backup-*.sql
