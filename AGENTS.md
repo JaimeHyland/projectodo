@@ -1,3 +1,11 @@
+# Standing user preference: copy reports to the clipboard
+
+- Automatically copy every completed report to the system clipboard before
+  sending it to the user; do not wait for a separate request.
+- Copy the complete report, excluding secrets and credentials. Confirm that it
+  was copied only after the clipboard operation succeeds.
+- If clipboard access fails, say so plainly rather than claiming success.
+
 # Standing user preference: strict cost discipline
 
 The user reported spending almost EUR 90 in 24 hours and explicitly instructed
