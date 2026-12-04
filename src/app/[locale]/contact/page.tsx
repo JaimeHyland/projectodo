@@ -3,6 +3,7 @@ import en from "@/messages/contact/en.json";
 import de from "@/messages/contact/de.json";
 import es from "@/messages/contact/es.json";
 import { ContentPanel, PageShell } from "@/components/PageShell";
+import ContactForm from "./ContactForm";
 
 interface ContactPageProps {
   params: Promise<{ locale: string }>;
@@ -18,6 +19,16 @@ export default async function ContactPage({ params }: ContactPageProps) {
 
   return (
     <PageShell title={messages.titleContact} accent="gold" maxWidth="4xl">
+      <ContentPanel>
+        <details>
+          <summary className="cursor-pointer rounded text-xl font-semibold marker:text-[#c79a45] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-600">
+            {messages.form.title}
+          </summary>
+          <div className="mt-5">
+            <ContactForm messages={messages.form} locale={locale} />
+          </div>
+        </details>
+      </ContentPanel>
       <div className="grid gap-5 md:grid-cols-2">
       <ContentPanel className="space-y-2">
         <p className="font-semibold">{contact.name}</p>

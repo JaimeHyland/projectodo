@@ -19,5 +19,20 @@
       "websiteLabel": "Internet",
       "website": "www.projectodo.de"
     }
+  },
+  "form": {
+    "title": "Schreiben Sie uns",
+    "name": "Name",
+    "email": "E-Mail-Adresse",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "send": "Nachricht senden",
+    "submitting": "Wird gesendet…",
+    "success": "Vielen Dank! Ihre Anfrage wurde gesendet. Wir melden uns bald bei Ihnen.",
+    "error": "Wir konnten den Versand Ihrer Nachricht nicht bestätigen. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt per E-Mail.",
+    "rateLimited": "Sie haben kürzlich mehrere Anfragen gesendet. Bitte warten Sie zehn Minuten, bevor Sie es erneut versuchen.",
+    "invalidField": "Bitte geben Sie einen gültigen Wert innerhalb der zulässigen Feldlänge ein.",
+    "privacy": "Wir verwenden Ihre Angaben, um Ihre Anfrage zu beantworten. Wir nutzen sie nicht für andere Zwecke und geben sie nicht an Dritte für deren eigene Zwecke weiter.",
+    "privacyLink": "Datenschutzhinweise"
   }
 }
