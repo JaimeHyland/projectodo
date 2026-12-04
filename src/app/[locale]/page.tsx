@@ -52,7 +52,7 @@ export default async function HomePage({ params }: HomePageProps) {
 
   
   return (
-    <main className="bg-[#f5f2eb] px-4 py-8 text-[#292826] sm:px-6 sm:py-12 lg:px-8 lg:py-16">
+    <main className="bg-[#f5f2eb] px-4 pt-[calc(2rem/3)] pb-8 text-[#292826] sm:px-6 sm:pt-4 sm:pb-12 lg:px-8 lg:pt-[calc(4rem/3)] lg:pb-16">
       <div className="mx-auto max-w-6xl space-y-8 sm:space-y-10">
         <section className="grid overflow-hidden rounded-2xl border border-black/10 bg-white shadow-[0_18px_50px_rgba(55,49,40,0.10)] lg:grid-cols-[minmax(0,1.05fr)_minmax(22rem,0.95fr)]">
           <div className="relative min-h-64 sm:min-h-80 lg:min-h-[29rem]">
@@ -81,9 +81,9 @@ export default async function HomePage({ params }: HomePageProps) {
             </div>
           </div>
 
-          <div className="flex flex-col justify-center p-6 sm:p-9 lg:p-12">
-            <div className="mb-6 h-1 w-16 rounded-full bg-[#c27a4a]" />
-            <h1 className="text-3xl font-bold tracking-tight text-[#22211f] sm:text-4xl">
+          <div className="flex flex-col justify-center px-4 py-3 sm:px-6 sm:py-4 lg:px-8 lg:py-5">
+            <div className="mb-2 h-1 w-16 rounded-full bg-[#c27a4a]" />
+            <h1 className="text-xl font-bold tracking-tight text-[#22211f] sm:text-2xl">
               {messages.titleHome}
             </h1>
 

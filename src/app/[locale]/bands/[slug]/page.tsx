@@ -84,14 +84,14 @@ export default async function PublicBandPage({ params }: BandPageProps) {
 
   return (
     <div
-      className="min-h-full px-4 py-8 sm:px-6 sm:py-10"
+      className="min-h-full px-4 pt-[calc(2rem/3)] pb-8 sm:px-6 sm:pt-[calc(2.5rem/3)] sm:pb-10"
       style={{
         color: page.foreground_colour,
         backgroundColor: page.background_colour,
       }}
     >
       <article className="mx-auto max-w-3xl">
-      <h1 className="text-3xl font-bold">{page.band.name}</h1>
+      <h1 className="text-xl font-bold">{page.band.name}</h1>
 
       {page.band.genres.length > 0 && (
         <p className="mt-2 text-sm">

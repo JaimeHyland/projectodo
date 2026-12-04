@@ -12,8 +12,8 @@ export default async function BandPagesPage({ params }: LessonPagesPageProps) {
   const messages = await getPageContent("lesson-pages", locale, locale === "de" ? de : locale === "es" ? es : en);
 
   return (
-    <main className="p-8 text-center">
-      <h1 className="text-2xl font-bold">{messages.titleLessonPages}</h1>
+    <main className="px-6 pt-[calc(2rem/3)] pb-8 text-center">
+      <h1 className="text-xl font-bold">{messages.titleLessonPages}</h1>
     </main>
   );
 }
