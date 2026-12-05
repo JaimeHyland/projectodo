@@ -68,9 +68,15 @@ node_modules/
 /backend/db.sqlite3
 /backend/db.sqlite3-*
 
+# Local development database backups
+/backend/.local-postgres/
+/backend/.local-postgres-backup-*/
+
 # Private local PostgreSQL cluster, credentials, and deployment exports
 /backend/.local-postgres/
 /backend/cms-media/
+/backend/guestbook-private/
 
 # Backups
 .local-postgres-backup-*.sql
+/backend/.local-postgres-backup-2026-12-04/
