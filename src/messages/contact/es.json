@@ -19,5 +19,20 @@
       "websiteLabel": "Web",
       "website": "www.projectodo.de"
     }
+  },
+  "form": {
+    "title": "Escríbenos",
+    "name": "Nombre",
+    "email": "Dirección de correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "submitting": "Enviando…",
+    "success": "¡Gracias! Tu consulta se ha enviado. Te responderemos pronto.",
+    "error": "No hemos podido confirmar el envío de tu mensaje. Inténtalo de nuevo o escríbenos directamente por correo electrónico.",
+    "rateLimited": "Has enviado varias consultas recientemente. Espera diez minutos antes de volver a intentarlo.",
+    "invalidField": "Introduce un valor válido que no supere la longitud máxima del campo.",
+    "privacy": "Utilizamos los datos que nos facilitas para responder a tu consulta. No los usamos para otros fines ni los cedemos a terceros para sus propios fines.",
+    "privacyLink": "Información de privacidad"
   }
 }

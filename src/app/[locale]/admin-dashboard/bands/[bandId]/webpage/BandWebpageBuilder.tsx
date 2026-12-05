@@ -74,8 +74,8 @@ export default function BandWebpageBuilder({ locale, bandId, page }: {
     finally { setBusy(false); }
   }
 
-  return <div className="mx-auto max-w-3xl space-y-5 p-6">
-    <h1 className="text-2xl font-semibold">{saved ? m.edit : m.create}</h1>
+  return <div className="mx-auto max-w-3xl space-y-5 px-4 pt-2 pb-6">
+    <h1 className="text-xl font-semibold">{saved ? m.edit : m.create}</h1>
     {saved?.band.name && <p>{saved.band.name}</p>}
     <form className="space-y-4" onSubmit={event => { event.preventDefault(); void savePage(); }}>
       <fieldset disabled={busy} className="space-y-4 disabled:opacity-60">

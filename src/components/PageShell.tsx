@@ -47,8 +47,8 @@ export function PageShell({
     <div
       className={
         compact
-          ? "bg-[#f5f2eb] px-3 py-3 text-[#292826] sm:px-5 sm:py-4 lg:px-6"
-          : "bg-[#f5f2eb] px-4 py-8 text-[#292826] sm:px-6 sm:py-12 lg:px-8 lg:py-14"
+          ? "bg-[#f5f2eb] px-3 pt-1 pb-3 text-[#292826] sm:px-5 sm:pt-[calc(1rem/3)] sm:pb-4 lg:px-6"
+          : "bg-[#f5f2eb] px-4 pt-[calc(2rem/3)] pb-8 text-[#292826] sm:px-6 sm:pt-4 sm:pb-12 lg:px-8 lg:pt-[calc(3.5rem/3)] lg:pb-14"
       }
     >
       <div
@@ -57,16 +57,16 @@ export function PageShell({
         <header
           className={
             compact
-              ? "rounded-xl border border-black/10 bg-white px-5 pb-2 pt-4 shadow-[0_8px_24px_rgba(55,49,40,0.07)] sm:px-6 sm:pb-2 sm:pt-5"
-              : "rounded-2xl border border-black/10 bg-white px-6 py-7 shadow-[0_10px_32px_rgba(55,49,40,0.08)] sm:px-9 sm:py-9"
+              ? "rounded-xl border border-black/10 bg-white px-4 py-1 shadow-[0_8px_24px_rgba(55,49,40,0.07)] sm:px-5 sm:pt-1.5"
+              : "rounded-2xl border border-black/10 bg-white px-4 py-3 shadow-[0_10px_32px_rgba(55,49,40,0.08)] sm:px-6 sm:py-4"
           }
         >
           <div
-            className={`${compact ? "mb-3 h-0.5 w-12" : "mb-5 h-1 w-14"} rounded-full ${accentClasses[accent]}`}
+            className={`${compact ? "h-0.5 w-12" : "h-1 w-14"} mb-1 rounded-full ${accentClasses[accent]}`}
           />
           <div className={metaInline ? "sm:flex sm:items-baseline sm:gap-4" : undefined}>
             <h1
-              className={`${compact ? "text-2xl" : "text-3xl sm:text-4xl"} shrink-0 font-bold tracking-tight text-[#22211f]`}
+              className={`${compact ? "text-xl" : "text-xl sm:text-2xl"} shrink-0 font-bold tracking-tight text-[#22211f]`}
             >
               {title}
             </h1>
@@ -82,7 +82,7 @@ export function PageShell({
             <div
               className={
                 compact
-                  ? "-mx-5 mt-2 border-t border-black/10 px-5 pt-1.5 sm:-mx-6 sm:px-6"
+                  ? "-mx-4 mt-2 border-t border-black/10 px-4 pt-1.5 sm:-mx-5 sm:px-5"
                   : "mt-6 border-t border-black/10 pt-5"
               }
             >

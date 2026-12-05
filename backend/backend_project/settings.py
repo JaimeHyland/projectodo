@@ -98,6 +98,10 @@ MIDDLEWARE = [
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
 
+# TEMPORARY contact diagnostics: development only, before CSRF middleware.
+if DEBUG:
+    MIDDLEWARE.insert(0, "core.contact_diagnostics.ContactDiagnosticsMiddleware")
+
 CORS_ALLOW_CREDENTIALS = True
 
 CORS_ALLOWED_ORIGINS = [
@@ -237,6 +241,17 @@ EMAIL_USE_SSL = False
 EMAIL_HOST_USER = config("EMAIL_HOST_USER")
 EMAIL_HOST_PASSWORD = config("EMAIL_HOST_PASSWORD")
 DEFAULT_FROM_EMAIL = f"Projectodo <{EMAIL_HOST_USER}>"
+
+# Contact mail never falls back to authentication credentials.
+CONTACT_EMAIL_HOST = config("CONTACT_EMAIL_HOST", default="smtp.strato.de")
+CONTACT_EMAIL_PORT = config("CONTACT_EMAIL_PORT", default=587, cast=int)
+CONTACT_EMAIL_HOST_USER = config("CONTACT_EMAIL_HOST_USER", default="")
+CONTACT_EMAIL_HOST_PASSWORD = config("CONTACT_EMAIL_HOST_PASSWORD", default="")
+CONTACT_EMAIL_USE_TLS = config("CONTACT_EMAIL_USE_TLS", default=True, cast=bool)
+CONTACT_EMAIL_TIMEOUT = config("CONTACT_EMAIL_TIMEOUT", default=5, cast=float)
+CONTACT_EMAIL_RECIPIENT = config("CONTACT_EMAIL_RECIPIENT", default="info@projectodo.de")
+# Only enable after verifying the trusted reverse-proxy chain (see README).
+CONTACT_TRUSTED_PROXY_HOPS = config("CONTACT_TRUSTED_PROXY_HOPS", default=0, cast=int)
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.0/howto/static-files/

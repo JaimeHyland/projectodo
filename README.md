@@ -1,5 +1,68 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Contact form configuration
+
+The Contact page posts JSON through the existing Next.js `/api/` rewrite to
+Django's `/api/contact/`, using the existing CSRF endpoint/cookie. Name, email,
+subject and message are required (limits: 100, 254, 200 and 5000 characters).
+The current contact destination is `info@projectodo.de`. Contact mail uses the
+SMTP mailbox as its sender and the visitor's email as Reply-To.
+
+Add these **only to `backend/.env` locally**, with the working contact mailbox
+credentials from jaime-hyland.com. Set the same variables in the Django backend's
+production environment (Heroku config vars) before using the production form:
+
+```dotenv
+CONTACT_EMAIL_HOST=smtp.strato.de
+CONTACT_EMAIL_PORT=587
+CONTACT_EMAIL_USE_TLS=True
+CONTACT_EMAIL_HOST_USER=your-full-mailbox-address
+CONTACT_EMAIL_HOST_PASSWORD=your-mailbox-password
+CONTACT_EMAIL_TIMEOUT=5
+CONTACT_EMAIL_RECIPIENT=info@projectodo.de
+CONTACT_TRUSTED_PROXY_HOPS=0
+```
+
+Only the contact username and password have no usable defaults. Do not copy
+them into frontend variables. `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`,
+`DEFAULT_FROM_EMAIL` and authentication mail behavior remain unchanged.
+Contact mail always requires STARTTLS and certificate/hostname verification,
+including Windows development. Timeout must be greater than zero and at most
+10 seconds (default 5 seconds per SMTP socket operation). Browser requests also
+have finite timeouts. A timeout after SMTP acceptance can leave delivery status
+uncertain; the error message therefore says the send could not be confirmed.
+Success means SMTP acceptance, not proof of final inbox delivery.
+
+Run `python manage.py migrate` in the backend before submitting locally. The
+existing Heroku release command runs migrations on deployment. No deployment
+is needed to configure local development. No new frontend secrets are needed;
+the existing `NEXT_PUBLIC_API_BASE_URL` must still point at the Django backend.
+
+Rate limiting allows five valid attempts per IP per ten-minute window, including
+failed SMTP attempts. Counters live in the shared database, with PostgreSQL row
+locks to serialize concurrent requests across workers/instances. All instances
+must share the database and Django secret key. SQLite is suitable for sequential
+local checks, not concurrent production enforcement. Expired other-IP counters
+are removed on subsequent submissions; only keyed IP digests/counters are stored,
+never message contents. Honeypot submissions are silently accepted without mail.
+
+**Proxy configuration:** the safe default `CONTACT_TRUSTED_PROXY_HOPS=0` ignores
+forwarded headers and uses the immediate peer IP. Through a proxy this can group
+visitors into a shared limit. Before production, verify how Vercel's Next.js
+rewrite and Heroku append `X-Forwarded-For`, then set the exact number of trusted
+appended hops: 1 for a direct browser-to-Heroku request, or 2 only if the verified
+Vercel-to-Heroku chain appends both client and proxy IPs. The limiter selects that
+entry counting from the right. Do not trust an arbitrary leftmost header or set
+more hops than the enforced proxy chain: clients can spoof earlier entries.
+If the chain cannot be verified, keep 0 (conservative shared limit) or configure
+a trusted ingress that replaces incoming forwarding headers. This must be
+checked in the actual deployment; local tests cannot verify that platform chain.
+See [Heroku's forwarding-header documentation](https://devcenter.heroku.com/articles/http-routing#heroku-headers).
+
+Focused checks (all mail mocked; never send test email):
+`python manage.py test core.tests_contact` and
+`npx playwright test --config playwright.contact.config.ts`.
+
 ## Getting Started
 
 First, run the development server:

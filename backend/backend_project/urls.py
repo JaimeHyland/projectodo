@@ -19,9 +19,11 @@ from django.urls import path, include
 from django.conf import settings
 from django.conf.urls.static import static
 from .views import home
+from core.contact import contact
 
 
 urlpatterns = [
+    path('api/contact/', contact),
     path('', home),
     path('admin/', admin.site.urls),
     path('api/auth/', include('user_accounts.urls')),
