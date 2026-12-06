@@ -2,21 +2,28 @@
 
 import { EditorContent, useEditor, useEditorState } from "@tiptap/react";
 import StarterKit from "@tiptap/starter-kit";
+import dynamic from "next/dynamic";
+import { Bold, Italic, Underline, List, ListOrdered, Link as LinkIcon, Undo2, Redo2, Smile } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { GREETING_LIMIT, greetingLength, isHttpLink } from "@/lib/guestbook-content";
+import { greetingLinkDraft, greetingLinkTransaction, type GreetingLinkDraft } from "@/lib/guestbook-links";
+import { toggleGreetingList } from "@/lib/guestbook-lists";
+import GreetingLinkModal from "./GreetingLinkModal";
 import type en from "@/messages/guestbook/en.json";
 
 type Messages = typeof en.guestbook;
-const control = "rounded border border-black/20 bg-white px-2.5 py-2 text-sm aria-pressed:bg-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 disabled:cursor-not-allowed disabled:opacity-40";
+const control = "inline-flex h-10 w-10 items-center justify-center rounded border border-black/20 bg-white hover:bg-gray-50 aria-pressed:bg-amber-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 disabled:cursor-not-allowed disabled:opacity-40";
+const GreetingEmojiPicker = dynamic(() => import("./GreetingEmojiPicker"), { ssr: false });
 
-export default function GreetingEditor({ id, value, onChange, disabled, invalid, messages: m }: {
+export default function GreetingEditor({ id, value, onChange, disabled, invalid, locale, messages: m }: {
   id: string; value: string; onChange: (html: string) => void; disabled: boolean;
-  invalid: boolean; messages: Messages;
+  invalid: boolean; locale: string; messages: Messages;
 }) {
-  const [linkOpen, setLinkOpen] = useState(false);
-  const [linkUrl, setLinkUrl] = useState("");
-  const [linkError, setLinkError] = useState(false);
-  const linkInput = useRef<HTMLInputElement>(null);
+  const [emojiOpen, setEmojiOpen] = useState(false);
+  const emojiButton = useRef<HTMLButtonElement>(null);
+  const emojiSelection = useRef({ from: 1, to: 1 });
+  const [linkDraft, setLinkDraft] = useState<GreetingLinkDraft | null>(null);
+  const linkSelection = useRef({ from: 1, to: 1 });
   const count = greetingLength(value);
   const editor = useEditor({
     immediatelyRender: false,
@@ -41,57 +48,68 @@ export default function GreetingEditor({ id, value, onChange, disabled, invalid,
   });
   const state = useEditorState({ editor, selector: ({ editor }) => editor ? {
     bold: editor.isActive("bold"), italic: editor.isActive("italic"), underline: editor.isActive("underline"),
-    bullet: editor.isActive("bulletList"), ordered: editor.isActive("orderedList"), link: editor.isActive("link"),
+    bullet: editor.isActive("bulletList"), ordered: editor.isActive("orderedList"),
     undo: editor.can().undo(), redo: editor.can().redo(),
   } : null });
 
   useEffect(() => { editor?.setEditable(!disabled); }, [editor, disabled]);
-  useEffect(() => { if (linkOpen) linkInput.current?.focus(); }, [linkOpen]);
 
-  function applyLink() {
-    const href = linkUrl.trim();
-    if (!isHttpLink(href)) { setLinkError(true); return; }
-    editor?.chain().focus().extendMarkRange("link").setLink({ href }).run();
-    setLinkOpen(false); setLinkError(false);
+  function closeLink() {
+    setLinkDraft(null);
+    if (editor && linkDraft) editor.chain().focus().setTextSelection(linkSelection.current).run();
+  }
+
+  function applyLink(marker: string, href: string) {
+    if (!editor || !linkDraft || disabled) return;
+    const transaction = greetingLinkTransaction(editor.state, linkDraft, marker, href);
+    if (!transaction) return;
+    editor.view.dispatch(transaction);
+    setLinkDraft(null);
+    editor.commands.focus();
   }
 
   return <div className="space-y-2">
     <div role="group" aria-label={m.editor.toolbar} className="flex flex-wrap gap-1">
-      <button type="button" className={control} disabled={disabled || !editor} aria-pressed={state?.bold ?? false}
-        onClick={() => editor?.chain().focus().toggleBold().run()}>{m.editor.bold}</button>
-      <button type="button" className={control} disabled={disabled || !editor} aria-pressed={state?.italic ?? false}
-        onClick={() => editor?.chain().focus().toggleItalic().run()}>{m.editor.italic}</button>
-      <button type="button" className={control} disabled={disabled || !editor} aria-pressed={state?.underline ?? false}
-        onClick={() => editor?.chain().focus().toggleUnderline().run()}>{m.editor.underline}</button>
-      <button type="button" className={control} disabled={disabled || !editor} aria-pressed={state?.bullet ?? false}
-        onClick={() => editor?.chain().focus().toggleBulletList().run()}>{m.editor.bulletList}</button>
-      <button type="button" className={control} disabled={disabled || !editor} aria-pressed={state?.ordered ?? false}
-        onClick={() => editor?.chain().focus().toggleOrderedList().run()}>{m.editor.orderedList}</button>
-      <button type="button" className={control} disabled={disabled || !editor} aria-expanded={linkOpen} aria-controls={`${id}-link-controls`}
-        onClick={() => { setLinkUrl(editor?.getAttributes("link").href ?? ""); setLinkError(false); setLinkOpen(!linkOpen); }}>{m.editor.link}</button>
-      <button type="button" className={control} disabled={disabled || !state?.link}
-        onClick={() => editor?.chain().focus().extendMarkRange("link").unsetLink().run()}>{m.editor.removeLink}</button>
-      <button type="button" className={control} disabled={disabled || !state?.undo}
-        onClick={() => editor?.chain().focus().undo().run()}>{m.editor.undo}</button>
-      <button type="button" className={control} disabled={disabled || !state?.redo}
-        onClick={() => editor?.chain().focus().redo().run()}>{m.editor.redo}</button>
+      <button type="button" className={control} aria-label={m.editor.bold} title={m.editor.bold} disabled={disabled || !editor} aria-pressed={state?.bold ?? false}
+        onClick={() => editor?.chain().focus().toggleBold().run()}><Bold aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.italic} title={m.editor.italic} disabled={disabled || !editor} aria-pressed={state?.italic ?? false}
+        onClick={() => editor?.chain().focus().toggleItalic().run()}><Italic aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.underline} title={m.editor.underline} disabled={disabled || !editor} aria-pressed={state?.underline ?? false}
+        onClick={() => editor?.chain().focus().toggleUnderline().run()}><Underline aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.bulletList} title={m.editor.bulletList} disabled={disabled || !editor} aria-pressed={state?.bullet ?? false}
+        onPointerDown={event => { if (event.button === 0) event.preventDefault(); }}
+        onClick={() => editor?.chain().focus().command(toggleGreetingList("bulletList")).run()}><List aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.orderedList} title={m.editor.orderedList} disabled={disabled || !editor} aria-pressed={state?.ordered ?? false}
+        onPointerDown={event => { if (event.button === 0) event.preventDefault(); }}
+        onClick={() => editor?.chain().focus().command(toggleGreetingList("orderedList")).run()}><ListOrdered aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.link} title={m.editor.link} disabled={disabled || !editor} aria-haspopup="dialog"
+        aria-expanded={Boolean(linkDraft)} aria-controls={linkDraft ? `${id}-link-modal` : undefined}
+        onClick={() => {
+          if (!editor) return;
+          linkSelection.current = { from: editor.state.selection.from, to: editor.state.selection.to };
+          setLinkDraft(greetingLinkDraft(editor.state));
+        }}><LinkIcon aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.undo} title={m.editor.undo} disabled={disabled || !state?.undo}
+        onClick={() => editor?.chain().focus().undo().run()}><Undo2 aria-hidden="true" size={18} /></button>
+      <button type="button" className={control} aria-label={m.editor.redo} title={m.editor.redo} disabled={disabled || !state?.redo}
+        onClick={() => editor?.chain().focus().redo().run()}><Redo2 aria-hidden="true" size={18} /></button>
+      <button ref={emojiButton} type="button" disabled={disabled || !editor}
+        className="ml-1 inline-flex h-11 w-11 shrink-0 items-center justify-center self-center rounded-full border border-amber-200 bg-amber-50 text-amber-900 transition-colors hover:bg-amber-100 aria-expanded:border-amber-500 aria-expanded:bg-amber-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 disabled:cursor-not-allowed disabled:opacity-40"
+        title={m.editor.emoji} aria-label={m.editor.emoji} aria-haspopup="dialog" aria-expanded={emojiOpen && !disabled}
+        aria-controls={emojiOpen && !disabled ? `${id}-emoji-picker` : undefined}
+        onClick={() => {
+          if (!editor) return;
+          emojiSelection.current = { from: editor.state.selection.from, to: editor.state.selection.to };
+          setEmojiOpen(!emojiOpen);
+        }}><Smile aria-hidden="true" size={24} strokeWidth={1.75} /></button>
     </div>
-    {linkOpen && <fieldset id={`${id}-link-controls`} disabled={disabled} className="space-y-2 rounded border border-black/15 p-3">
-      <label htmlFor={`${id}-link`} className="block text-sm">{m.editor.linkUrl}</label>
-      <input ref={linkInput} id={`${id}-link`} type="url" inputMode="url" value={linkUrl}
-        className="w-full rounded border border-black/25 px-3 py-2 focus:outline-amber-600"
-        aria-invalid={linkError} aria-describedby={linkError ? `${id}-link-error` : undefined}
-        onChange={event => { setLinkUrl(event.target.value); setLinkError(false); }}
-        onKeyDown={event => {
-          if (event.key === "Enter") { event.preventDefault(); applyLink(); }
-          if (event.key === "Escape") { event.preventDefault(); setLinkOpen(false); editor?.commands.focus(); }
-        }} />
-      {linkError && <p id={`${id}-link-error`} role="alert" className="text-sm text-red-700">{m.editor.invalidLink}</p>}
-      <div className="flex gap-2">
-        <button type="button" className={control} onClick={applyLink}>{m.editor.applyLink}</button>
-        <button type="button" className={control} onClick={() => { setLinkOpen(false); editor?.commands.focus(); }}>{m.editor.cancel}</button>
-      </div>
-    </fieldset>}
+    {emojiOpen && !disabled && <GreetingEmojiPicker id={`${id}-emoji-picker`} anchor={emojiButton} locale={locale} messages={m.editor}
+      onClose={() => { setEmojiOpen(false); emojiButton.current?.focus(); }}
+      onSelect={emoji => {
+        setEmojiOpen(false);
+        editor?.chain().focus().setTextSelection(emojiSelection.current).insertContent({ type: "text", text: emoji }).run();
+      }} />}
+    {linkDraft && <GreetingLinkModal id={`${id}-link-modal`} draft={linkDraft} messages={m.editor} onSave={applyLink} onCancel={closeLink} />}
     <EditorContent editor={editor} />
     <p id={`${id}-counter`} aria-live="polite" className={count > GREETING_LIMIT ? "text-sm text-red-700" : "text-sm text-[#68645e]"}>
       {m.editor.counter.replace("{count}", String(count)).replace("{limit}", String(GREETING_LIMIT))}

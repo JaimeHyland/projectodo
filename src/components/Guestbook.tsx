@@ -115,7 +115,7 @@ export default function Guestbook({ locale, messages: m, canSubmit = false, mode
       <form onSubmit={submit} className="mt-5 space-y-3 rounded-xl border border-black/10 p-4">
         <fieldset disabled={busy || !loaded} className="space-y-3">
           <label htmlFor={`${id}-text`} className="block">{m.text}</label>
-          <GreetingEditor key={editorVersion} id={`${id}-text`} value={draft} messages={m} disabled={busy || !loaded} invalid={editorInvalid}
+          <GreetingEditor key={editorVersion} id={`${id}-text`} value={draft} messages={m} locale={locale} disabled={busy || !loaded} invalid={editorInvalid}
             onChange={html => { setDraft(html); setEditorInvalid(false); }} />
           <button type="submit" className={button} disabled={greetingLength(draft) > GREETING_LIMIT}>{m.submit}</button>
         </fieldset>
@@ -140,6 +140,12 @@ export default function Guestbook({ locale, messages: m, canSubmit = false, mode
       </div>
       {/* Both public and admin API responses escape legacy text and sanitise HTML in Django. */}
       <div className="whitespace-pre-wrap break-words [overflow-wrap:anywhere] [&_p]:my-2 [&_ul]:list-disc [&_ol]:list-decimal [&_ul]:pl-6 [&_ol]:pl-6 [&_a]:text-blue-800 [&_a]:underline"
+        ref={element => {
+          element?.querySelectorAll<HTMLAnchorElement>("a[href]").forEach(link => {
+            link.target = "_blank";
+            link.rel = "noopener noreferrer nofollow";
+          });
+        }}
         dangerouslySetInnerHTML={{ __html: entry.text }} />
       {moderate && <fieldset disabled={busy} className="space-y-3 border-t border-black/10 pt-3">
         <div className="flex flex-wrap gap-2">
