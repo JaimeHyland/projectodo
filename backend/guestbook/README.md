@@ -2,8 +2,11 @@
 
 The public Guestbook and webmaster dashboard use the existing Django sessions,
 CSRF middleware and Next.js API rewrite. A small Tiptap editor offers bold, italic,
-underline, paragraphs/line breaks, lists, HTTP/HTTPS links and undo/redo. Unsupported
-StarterKit features are disabled. The English, German and Spanish interfaces use the existing
+underline, paragraphs/line breaks, lists, HTTP/HTTPS links and undo/redo. Toolbar
+icons have translated labels and tooltips. Links are created or edited in a modal
+with marker text and a URL. A lazily loaded emoji-picker-react picker offers native
+emoji, search, categories, skin tones and recents. Unsupported StarterKit features
+are disabled. The English, German and Spanish interfaces use the existing
 Guestbook message files; greetings remain in their original language.
 
 ## Submission and moderation
@@ -121,6 +124,11 @@ Apply only Guestbook migrations after confirming projectodo_local at
 
 ## Focused verification
 
+Run the link and list helper tests from the repository root with
+`npm run test:guestbook`. They run without a browser or database and emit no
+compiled files. TypeScript checking remains a separate `npx tsc --noEmit --incremental false`
+step. Playwright excludes these Node test files from browser-test discovery.
+
 Isolated settings import no application settings or .env. They use the disposable
 loopback PostgreSQL cluster at 127.0.0.1:55439 (maintenance database postgres).
 Django creates/drops test_projectodo_guestbook_stage1. Never point these settings
@@ -146,4 +154,4 @@ with the real sanitizer, in-memory entries and no database or mail. They exercis
 the editor, links, history, translations, mobile width, executable-content removal
 and dashboard counts after moderation and reloads. No real email is sent. Translation text corrections, explicit rejection semantics, pending-cap
 moderation changes, pin simplification and account
-deletion behaviour remain separate tasks. No symbol-selection feature is included.
+deletion behaviour remain separate tasks.

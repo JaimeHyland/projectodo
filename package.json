@@ -6,7 +6,8 @@
     "dev": "next dev -H 127.0.0.1 -p 3000",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:guestbook": "node tests/run-guestbook-tests.cjs"
   },
   "dependencies": {
     "@tiptap/pm": "3.35.1",
