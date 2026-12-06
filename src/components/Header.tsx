@@ -72,9 +72,9 @@ export function Header() {
       ? [
           { label: headerMessages.menuNews, href: '/news' },
           { label: headerMessages.menuPress, href: '/press' },
-          { label: headerMessages.menuGuestbook, href: '/guestbook' },
         ]
       : []),
+    { label: headerMessages.menuGuestbook, href: '/guestbook' },
     { label: headerMessages.menuContact, href: '/contact' },
     ...(isWebmaster
       ? [{ label: headerMessages.menuAdmin, href: '/admin-dashboard' }]
@@ -534,7 +534,6 @@ export function Header() {
                     '/press',
                     '/news',
                     '/admin-dashboard',
-                    '/guestbook',
                   ];
 
                   const isProtectedPath = protectedPaths.some((protectedPath) =>
