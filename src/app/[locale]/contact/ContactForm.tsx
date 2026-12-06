@@ -2,8 +2,6 @@
 
 import Link from "next/link";
 import { useRef, useState, type FormEvent } from "react";
-import { apiUrl } from "@/lib/api";
-import { csrfJsonHeaders } from "@/lib/csrf";
 import type en from "@/messages/contact/en.json";
 
 type Field = "name" | "email" | "subject" | "message";
@@ -45,16 +43,11 @@ export default function ContactForm({ messages: m, locale }: { messages: typeof 
     busy.current = true;
     setPending(true);
     try {
-      // Reuse the site's same-origin proxy and existing CSRF cookie workflow.
-      trace("csrf_request_sent");
-      const csrf = await fetch(apiUrl("auth/csrf"), {
-        credentials: "include", cache: "no-store", signal: AbortSignal.timeout(10000),
-      });
-      trace("csrf_response_received", { status: csrf.status });
-      if (!csrf.ok) throw new Error();
-      trace("contact_request_sent", { csrfHeaderPresent: Boolean((csrfJsonHeaders() as Record<string, string>)["X-CSRFToken"]) });
-      const result = await fetch(apiUrl("contact"), {
-        method: "POST", credentials: "include", headers: csrfJsonHeaders(),
+      // Submitted directly to this site's own Next.js API route (Nodemailer
+      // + STRATO SMTP) - no Django session/CSRF involved.
+      trace("contact_request_sent");
+      const result = await fetch("/api/contact/", {
+        method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify(data), signal: AbortSignal.timeout(45000),
       });
       const body = await result.json().catch(() => null);

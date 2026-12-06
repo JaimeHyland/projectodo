@@ -2,62 +2,58 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Contact form configuration
 
-The Contact page posts JSON through the existing Next.js `/api/` rewrite to
-Django's `/api/contact/`, using the existing CSRF endpoint/cookie. Name, email,
-subject and message are required (limits: 100, 254, 200 and 5000 characters).
-The current contact destination is `info@projectodo.de`. Contact mail uses the
-SMTP mailbox as its sender and the visitor's email as Reply-To.
+The Contact page posts JSON directly to this app's own Next.js API route at
+`/api/contact/` (`src/app/api/contact/route.ts`), which sends mail itself via
+Nodemailer over STRATO SMTP. This route is a filesystem route, so it is served
+in place of (and takes priority over) the generic `/api/:path*` rewrite to
+Django in `next.config.ts` - Django, PostgreSQL and Heroku are no longer
+involved in contact-form submission. No CSRF step is needed: unlike the Django
+endpoint it replaces, this route isn't behind Django's session/cookie-based
+CSRF middleware.
 
-Add these **only to `backend/.env` locally**, with the working contact mailbox
-credentials from jaime-hyland.com. Set the same variables in the Django backend's
-production environment (Heroku config vars) before using the production form:
+Name, email, subject and message are required (limits: 100, 254, 200 and 5000
+characters), with the same control-character and email-format checks the
+Django contact view used to enforce. The current contact destination is
+`info@projectodo.de`. Contact mail uses the SMTP mailbox as its sender and the
+visitor's email as Reply-To. The hidden `hp_field` honeypot and per-IP rate
+limiting (5 submissions per 10 minutes) are both preserved.
+
+Add these **only to `.env.local` locally** (project root, not `backend/.env`),
+with the working contact mailbox credentials from jaime-hyland.com. Set the
+same variable names in the Vercel project's Environment Variables (Production,
+and Preview if used) before using the production form:
 
 ```dotenv
-CONTACT_EMAIL_HOST=smtp.strato.de
-CONTACT_EMAIL_PORT=587
-CONTACT_EMAIL_USE_TLS=True
-CONTACT_EMAIL_HOST_USER=your-full-mailbox-address
-CONTACT_EMAIL_HOST_PASSWORD=your-mailbox-password
-CONTACT_EMAIL_TIMEOUT=5
-CONTACT_EMAIL_RECIPIENT=info@projectodo.de
-CONTACT_TRUSTED_PROXY_HOPS=0
+CONTACT_SMTP_HOST=smtp.strato.de
+CONTACT_SMTP_PORT=587
+CONTACT_SMTP_SECURE=false
+CONTACT_SMTP_USER=your-full-mailbox-address
+CONTACT_SMTP_PASSWORD=your-mailbox-password
+# Optional overrides (both already default to the values below):
+# CONTACT_RECIPIENT_EMAIL=info@projectodo.de
+# CONTACT_FROM_NAME=Projectodo
 ```
 
-Only the contact username and password have no usable defaults. Do not copy
-them into frontend variables. `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`,
-`DEFAULT_FROM_EMAIL` and authentication mail behavior remain unchanged.
-Contact mail always requires STARTTLS and certificate/hostname verification,
-including Windows development. Timeout must be greater than zero and at most
-10 seconds (default 5 seconds per SMTP socket operation). Browser requests also
-have finite timeouts. A timeout after SMTP acceptance can leave delivery status
-uncertain; the error message therefore says the send could not be confirmed.
-Success means SMTP acceptance, not proof of final inbox delivery.
+Only the SMTP username and password have no usable defaults. Do not copy them
+into `NEXT_PUBLIC_*` variables or any other value exposed to the browser.
+`CONTACT_SMTP_SECURE=false` selects STARTTLS on port 587, matching the working
+STRATO configuration; omit it (or set it to `true`) only for a future setup
+using implicit TLS on port 465.
 
-Run `python manage.py migrate` in the backend before submitting locally. The
-existing Heroku release command runs migrations on deployment. No deployment
-is needed to configure local development. No new frontend secrets are needed;
-the existing `NEXT_PUBLIC_API_BASE_URL` must still point at the Django backend.
+Rate limiting allows five submissions per IP per ten-minute window. Unlike the
+previous Django implementation, counters are held in-memory per warm Vercel
+serverless instance: they reset on cold starts and are **not** shared across
+concurrent instances. This is a simple deterrent against casual/scripted
+abuse, not a robust defence; see the route's comments for possible upgrades
+(e.g. Vercel KV/Upstash) if real abuse appears. Honeypot submissions are
+silently accepted without sending mail or consuming a rate-limit slot.
 
-Rate limiting allows five valid attempts per IP per ten-minute window, including
-failed SMTP attempts. Counters live in the shared database, with PostgreSQL row
-locks to serialize concurrent requests across workers/instances. All instances
-must share the database and Django secret key. SQLite is suitable for sequential
-local checks, not concurrent production enforcement. Expired other-IP counters
-are removed on subsequent submissions; only keyed IP digests/counters are stored,
-never message contents. Honeypot submissions are silently accepted without mail.
-
-**Proxy configuration:** the safe default `CONTACT_TRUSTED_PROXY_HOPS=0` ignores
-forwarded headers and uses the immediate peer IP. Through a proxy this can group
-visitors into a shared limit. Before production, verify how Vercel's Next.js
-rewrite and Heroku append `X-Forwarded-For`, then set the exact number of trusted
-appended hops: 1 for a direct browser-to-Heroku request, or 2 only if the verified
-Vercel-to-Heroku chain appends both client and proxy IPs. The limiter selects that
-entry counting from the right. Do not trust an arbitrary leftmost header or set
-more hops than the enforced proxy chain: clients can spoof earlier entries.
-If the chain cannot be verified, keep 0 (conservative shared limit) or configure
-a trusted ingress that replaces incoming forwarding headers. This must be
-checked in the actual deployment; local tests cannot verify that platform chain.
-See [Heroku's forwarding-header documentation](https://devcenter.heroku.com/articles/http-routing#heroku-headers).
+The Django `core.contact` view, its `ContactRateLimit` model/migration, and
+the `CONTACT_EMAIL_*`/`CONTACT_TRUSTED_PROXY_HOPS` backend settings are left
+in place but are no longer called by this frontend; they remain available for
+any other caller that still targets the Django backend directly. No backend
+migration or deployment is required for the contact form to work locally or
+on Vercel.
 
 Focused checks (all mail mocked; never send test email):
 `python manage.py test core.tests_contact` and
