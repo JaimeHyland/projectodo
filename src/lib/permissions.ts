@@ -21,6 +21,6 @@ export function canViewAdminDashboard(user: User | null) {
   );
 }
 
-export function canViewGuestbook(user: User | null) {
-  return !!user;
+export function canViewGuestbook() {
+  return true;
 }

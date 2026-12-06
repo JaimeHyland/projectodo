@@ -13,6 +13,10 @@ import AdminUsersTable from "./AdminUsersTable";
 import AdminLocationsTable, { type AppLocale } from "./AdminLocationsTable";
 import AdminBandsTable from "./AdminBandsTable";
 import PageContentEditor from "./PageContentEditor";
+import GuestbookModeration from "@/components/GuestbookModeration";
+import guestbookEn from "@/messages/guestbook/en.json";
+import guestbookDe from "@/messages/guestbook/de.json";
+import guestbookEs from "@/messages/guestbook/es.json";
 
 import en from "@/messages/admin-dashboard/en.json";
 import de from "@/messages/admin-dashboard/de.json";
@@ -80,16 +84,30 @@ async function getAdminUsers(): Promise<AdminUser[] | null> {
   return data.users;
 }
 
+async function getGuestbookPendingCount(): Promise<number | null> {
+  try {
+    const response = await serverApiFetch("/api/guestbook/admin/pending-count/");
+    if (!response.ok) return null;
+    const data = await response.json();
+    return Number.isInteger(data.pending_count) && data.pending_count >= 0 ? data.pending_count : null;
+  } catch {
+    // Unknown is not zero; the moderation listing can recover the count when opened.
+    return null;
+  }
+}
+
 export default async function AdminDashboardPage({ params }: AdminDashboardPageProps) {
   const { locale } = await params;
   const messages = locale === "de" ? de : locale === "es" ? es : en;
 
   await requireAdminDashboardAccess(locale);
+  const guestbookMessages = (locale === "de" ? guestbookDe : locale === "es" ? guestbookEs : guestbookEn).guestbook;
 
   const counts = await getUserGroupCounts();
   const adminUsers = await getAdminUsers();
   const locations = await getLocations();
   const bands = await getAdminBands();
+  const guestbookPendingCount = await getGuestbookPendingCount();
 
   const appLocale: AppLocale =
   locale === "de" || locale === "es" || locale === "en" ? locale : "en";
@@ -141,6 +159,7 @@ export default async function AdminDashboardPage({ params }: AdminDashboardPageP
       }
     >
       <div className="space-y-3">
+      <GuestbookModeration locale={appLocale} messages={guestbookMessages} initialPendingCount={guestbookPendingCount} />
       <CollapsibleSection title={messages.cms.title} defaultOpen={false} variant="admin">
         <PageContentEditor locale={appLocale} messages={messages.cms} />
       </CollapsibleSection>
