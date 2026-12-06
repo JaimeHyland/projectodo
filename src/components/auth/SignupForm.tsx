@@ -164,7 +164,7 @@ export default function SignupForm({
           required
           disabled={loading}
           autoComplete="username"
-          pattern="^[\w.@+-]+$"
+          pattern="^[\w.@+\-]+$"
           title={messages.signup.usernameRequirements}
           className="w-full border px-3 py-2 rounded focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
         />
