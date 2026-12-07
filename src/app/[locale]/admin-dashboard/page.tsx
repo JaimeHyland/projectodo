@@ -14,6 +14,7 @@ import AdminLocationsTable, { type AppLocale } from "./AdminLocationsTable";
 import AdminBandsTable from "./AdminBandsTable";
 import PageContentEditor from "./PageContentEditor";
 import GuestbookModeration from "@/components/GuestbookModeration";
+import VideoManagement from "@/components/videos/VideoManagement";
 import guestbookEn from "@/messages/guestbook/en.json";
 import guestbookDe from "@/messages/guestbook/de.json";
 import guestbookEs from "@/messages/guestbook/es.json";
@@ -160,6 +161,7 @@ export default async function AdminDashboardPage({ params }: AdminDashboardPageP
     >
       <div className="space-y-3">
       <GuestbookModeration locale={appLocale} messages={guestbookMessages} initialPendingCount={guestbookPendingCount} />
+      <VideoManagement locale={appLocale} />
       <CollapsibleSection title={messages.cms.title} defaultOpen={false} variant="admin">
         <PageContentEditor locale={appLocale} messages={messages.cms} />
       </CollapsibleSection>
