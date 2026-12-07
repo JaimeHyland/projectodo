@@ -1,3 +1,14 @@
+# Standing user preference: develop on the development branch
+
+- Before starting development or editing application code, check the current
+  Git branch and working-tree status. Use the local `development` branch,
+  not `main`, unless the user explicitly requests otherwise.
+- If another branch is checked out, switch to `development` only when existing
+  changes can be preserved safely. If switching is unsafe, explain the blocker
+  before making code changes; do not discard or overwrite work.
+- Leave committing to the user unless they explicitly ask the assistant to
+  commit.
+
 # Standing user preference: copy reports to the clipboard
 
 - Automatically copy every completed report to the system clipboard before
