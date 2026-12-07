@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "test:guestbook": "node tests/run-guestbook-tests.cjs",
-    "test:videos": "node tests/run-videos-tests.cjs"
+    "test:videos": "node tests/run-videos-tests.cjs",
+    "test:news": "node tests/run-news-tests.cjs"
   },
   "dependencies": {
     "@tiptap/pm": "3.35.1",

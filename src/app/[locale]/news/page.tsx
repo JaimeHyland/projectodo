@@ -1,4 +1,4 @@
-import { requireAdminDashboardAccess } from "@/lib/server-authorization";
+import News from "@/components/news/News";
 import en from "@/messages/news/en.json";
 import de from "@/messages/news/de.json";
 import es from "@/messages/news/es.json";
@@ -11,13 +11,12 @@ interface NewsPageProps {
 
 export default async function NewsPage({ params }: NewsPageProps) {
   const { locale } = await params;
-  await requireAdminDashboardAccess(locale);
 
   const messages = locale === "de" ? de : locale === "es" ? es : en;
 
   return (
     <PageShell title={messages.titleNews} accent="blue" maxWidth="4xl">
-      <ContentPanel className="min-h-40 bg-[#e8f2f6]" />
+      <ContentPanel className="bg-[#e8f2f6]"><News locale={locale} messages={messages.news} /></ContentPanel>
     </PageShell>
   );
 }

@@ -69,9 +69,9 @@ export function Header() {
     { label: headerMessages.menuLessons, href: '/lessons' },
     { label: headerMessages.menuBands, href: '/bands' },
     { label: headerMessages.menuVideos, href: '/videos' },
+    { label: headerMessages.menuNews, href: '/news' },
     ...(isWebmaster
       ? [
-          { label: headerMessages.menuNews, href: '/news' },
           { label: headerMessages.menuPress, href: '/press' },
         ]
       : []),
@@ -534,7 +534,6 @@ export function Header() {
 
                   const protectedPaths = [
                     '/press',
-                    '/news',
                     '/admin-dashboard',
                   ];
 

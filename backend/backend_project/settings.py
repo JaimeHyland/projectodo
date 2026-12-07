@@ -84,6 +84,7 @@ INSTALLED_APPS = [
     'core',
     'guestbook',
     'videos',
+    'news',
     'corsheaders',
     'certifi',
     'rest_framework',
