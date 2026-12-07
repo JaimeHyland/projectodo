@@ -68,6 +68,7 @@ export function Header() {
     { label: headerMessages.menuHome, href: '/' },
     { label: headerMessages.menuLessons, href: '/lessons' },
     { label: headerMessages.menuBands, href: '/bands' },
+    { label: headerMessages.menuVideos, href: '/videos' },
     ...(isWebmaster
       ? [
           { label: headerMessages.menuNews, href: '/news' },
@@ -85,6 +86,7 @@ export function Header() {
     '/': '#b8b8b8',
     '/lessons': '#fabe00',
     '/bands': '#7bae37',
+    '/videos': '#e99a9a',
     '/news': '#8ecae6',
     '/press': '#c6b5dc',
     '/guestbook': '#f8a020',

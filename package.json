@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test:guestbook": "node tests/run-guestbook-tests.cjs"
+    "test:guestbook": "node tests/run-guestbook-tests.cjs",
+    "test:videos": "node tests/run-videos-tests.cjs"
   },
   "dependencies": {
     "@tiptap/pm": "3.35.1",

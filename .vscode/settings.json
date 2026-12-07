@@ -12,7 +12,24 @@
         "tailwindcss",
         "vercel"
     ],
-  "python.defaultInterpreterPath": "${workspaceFolder}\\backend\\venv\\Scripts\\python.exe",
+    "python.experiments.optOutFrom": [
+        "pythonTerminalEnvVarActivation"
+    ],
+    "python-envs.terminal.autoActivationType": "off",
+    "python.terminal.activateEnvironment": false,
+    "terminal.integrated.profiles.windows": {
+        "Projectodo Backend": {
+            "path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+            "args": [
+                "-NoExit",
+                "-ExecutionPolicy",
+                "RemoteSigned",
+                "-Command",
+                "Set-Location 'C:\\coding\\projectodo\\backend'; & '.\\.venv\\Scripts\\Activate.ps1'"
+            ],
+            "overrideName": true
+        }
+    },
 
   "isort.interpreter": ["${workspaceFolder}\\backend\\venv\\Scripts\\python.exe"],
   "isort.importStrategy": "fromEnvironment",

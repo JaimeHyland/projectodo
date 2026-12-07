@@ -83,6 +83,7 @@ INSTALLED_APPS = [
     'bands',
     'core',
     'guestbook',
+    'videos',
     'corsheaders',
     'certifi',
     'rest_framework',
