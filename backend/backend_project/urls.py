@@ -27,6 +27,7 @@ urlpatterns = [
     path('api/guestbook/', include('guestbook.urls')),
     path('api/videos/', include('videos.urls')),
     path('api/news/', include('news.urls')),
+    path('api/press/', include('press.urls')),
     path('', home),
     path('admin/', admin.site.urls),
     path('api/auth/', include('user_accounts.urls')),

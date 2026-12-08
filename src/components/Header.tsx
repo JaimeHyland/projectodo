@@ -6,6 +6,7 @@ import { HeaderLink } from './HeaderLink';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { getCurrentLocale, switchLocale, SUPPORTED_LOCALES } from '@/lib/locale';
 import { apiUrl } from '@/lib/api';
+import { canViewPress } from '@/lib/permissions';
 
 import enHeaderMessages from '@/messages/header/en.json';
 import deHeaderMessages from '@/messages/header/de.json';
@@ -70,7 +71,7 @@ export function Header() {
     { label: headerMessages.menuBands, href: '/bands' },
     { label: headerMessages.menuVideos, href: '/videos' },
     { label: headerMessages.menuNews, href: '/news' },
-    ...(isWebmaster
+    ...(canViewPress(user)
       ? [
           { label: headerMessages.menuPress, href: '/press' },
         ]

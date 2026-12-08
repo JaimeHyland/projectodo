@@ -75,6 +75,7 @@ node_modules/
 # Private local PostgreSQL cluster, credentials, and deployment exports
 /backend/.local-postgres/
 /backend/cms-media/
+/backend/.press-private/
 
 # Backups
 .local-postgres-backup-*.sql

@@ -16,6 +16,7 @@ import PageContentEditor from "./PageContentEditor";
 import GuestbookModeration from "@/components/GuestbookModeration";
 import VideoManagement from "@/components/videos/VideoManagement";
 import NewsManagement from "@/components/news/NewsManagement";
+import PressManagement from "@/components/press/PressManagement";
 import guestbookEn from "@/messages/guestbook/en.json";
 import guestbookDe from "@/messages/guestbook/de.json";
 import guestbookEs from "@/messages/guestbook/es.json";
@@ -164,6 +165,7 @@ export default async function AdminDashboardPage({ params }: AdminDashboardPageP
       <GuestbookModeration locale={appLocale} messages={guestbookMessages} initialPendingCount={guestbookPendingCount} />
       <VideoManagement locale={appLocale} />
       <NewsManagement locale={appLocale} />
+      <PressManagement locale={appLocale} />
       <CollapsibleSection title={messages.cms.title} defaultOpen={false} variant="admin">
         <PageContentEditor locale={appLocale} messages={messages.cms} />
       </CollapsibleSection>

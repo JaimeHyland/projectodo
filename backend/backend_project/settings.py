@@ -85,6 +85,7 @@ INSTALLED_APPS = [
     'guestbook',
     'videos',
     'news',
+    'press',
     'corsheaders',
     'certifi',
     'rest_framework',
@@ -287,6 +288,11 @@ AWS_QUERYSTRING_AUTH = False
 
 # Uploaded CMS images never share collected-static paths or production local disk.
 CMS_MEDIA_ROOT = BASE_DIR / "cms-media"
+PRESS_PRIVATE_BUCKET_NAME = config("PRESS_PRIVATE_BUCKET_NAME", default="")
+STORAGES["press_private"] = (
+    {"BACKEND": "press.storage.PrivateFileStorage", "OPTIONS": {"location": BASE_DIR / ".press-private"}}
+    if DEBUG else {"BACKEND": "press.storage.PrivateS3Storage"}
+)
 if DEBUG:
     STORAGES["cms"] = {
         "BACKEND": "django.core.files.storage.FileSystemStorage",
