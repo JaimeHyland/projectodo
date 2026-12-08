@@ -1,6 +1,7 @@
 import { notFound, redirect } from 'next/navigation';
 
 import { serverApiFetch } from './server-api';
+import { canViewPress } from './permissions';
 
 
 export async function getCurrentUser() {
@@ -30,5 +31,12 @@ export async function requireAdminDashboardAccess(locale: string) {
     notFound();
   }
 
+  return user;
+}
+
+export async function requirePressAccess(locale: string) {
+  const user = await getCurrentUser();
+  if (!user) redirect(`/${locale}?auth=login`);
+  if (!canViewPress(user)) notFound();
   return user;
 }

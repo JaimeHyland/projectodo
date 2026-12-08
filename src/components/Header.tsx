@@ -6,6 +6,7 @@ import { HeaderLink } from './HeaderLink';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { getCurrentLocale, switchLocale, SUPPORTED_LOCALES } from '@/lib/locale';
 import { apiUrl } from '@/lib/api';
+import { canViewPress } from '@/lib/permissions';
 
 import enHeaderMessages from '@/messages/header/en.json';
 import deHeaderMessages from '@/messages/header/de.json';
@@ -69,9 +70,9 @@ export function Header() {
     { label: headerMessages.menuLessons, href: '/lessons' },
     { label: headerMessages.menuBands, href: '/bands' },
     { label: headerMessages.menuVideos, href: '/videos' },
-    ...(isWebmaster
+    { label: headerMessages.menuNews, href: '/news' },
+    ...(canViewPress(user)
       ? [
-          { label: headerMessages.menuNews, href: '/news' },
           { label: headerMessages.menuPress, href: '/press' },
         ]
       : []),
@@ -534,7 +535,6 @@ export function Header() {
 
                   const protectedPaths = [
                     '/press',
-                    '/news',
                     '/admin-dashboard',
                   ];
 

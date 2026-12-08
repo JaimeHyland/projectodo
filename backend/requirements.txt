@@ -17,6 +17,8 @@ jmespath==1.1.0
 mccabe==0.7.0
 packaging==26.0
 pillow==12.2.0
+reportlab==4.5.1
+charset-normalizer==3.5.3
 psycopg2==2.9.11
 psycopg2-binary==2.9.11
 pycodestyle==2.14.0
