@@ -17,6 +17,7 @@ from django.core.exceptions import ValidationError
 from django.views.decorators.http import require_POST, require_GET, require_http_methods
 from django.http import JsonResponse
 from django.views.decorators.csrf import ensure_csrf_cookie
+from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_http_methods
 from django.middleware.csrf import get_token
 from django.utils import translation
@@ -33,9 +34,12 @@ from user_accounts.permissions import is_webmaster
 User = get_user_model()
 
 
+@never_cache
 def auth_status(request):
+    from courses.calendar import can_view_calendar
     user = request.user
     return JsonResponse({
+        "can_view_calendar": can_view_calendar(user),
         "is_authenticated": user.is_authenticated,
         "is_superuser": (
             user.is_superuser

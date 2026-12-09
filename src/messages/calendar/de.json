@@ -1,0 +1,11 @@
+{
+  "title": "Kalender", "timezone": "Alle Uhrzeiten gelten für Europe/Berlin (Ortszeit).",
+  "teacher": "Lehrkraft", "participant": "Teilnehmer/in", "course": "Kurs", "location": "Unterrichtsort",
+  "all": "Alle", "loading": "Unterrichtstermine werden geladen…", "empty": "Keine Unterrichtstermine in diesem Zeitraum.",
+  "error": "Der Kalender konnte nicht geladen werden.", "denied": "Sie haben keinen Zugriff mehr auf diesen Kalender. Bitte melden Sie sich bei Bedarf erneut an.",
+  "retry": "Erneut versuchen", "cancelled": "Abgesagt", "unassigned": "Nicht zugewiesen",
+  "participants": "Teilnehmende", "myParticipation": "Sie nehmen an diesem Unterrichtstermin teil.",
+  "details": "Unterrichtsdetails", "close": "Details schließen", "today": "Heute",
+  "month": "Monat", "week": "Woche", "day": "Tag", "list": "Liste",
+  "previous": "Vorheriger Zeitraum", "next": "Nächster Zeitraum"
+}

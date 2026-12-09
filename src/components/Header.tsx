@@ -6,7 +6,7 @@ import { HeaderLink } from './HeaderLink';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { getCurrentLocale, switchLocale, SUPPORTED_LOCALES } from '@/lib/locale';
 import { apiUrl } from '@/lib/api';
-import { canViewPress } from '@/lib/permissions';
+import { canViewPress, canViewCalendar } from '@/lib/permissions';
 
 import enHeaderMessages from '@/messages/header/en.json';
 import deHeaderMessages from '@/messages/header/de.json';
@@ -30,6 +30,7 @@ export function Header() {
     username: string;
     isSuperuser: boolean;
     groups: string[];
+    canViewCalendar?: boolean;
   };
 
   const [menuOpen, setMenuOpen] = useState(false);
@@ -68,6 +69,7 @@ export function Header() {
   const menuItems = [
     { label: headerMessages.menuHome, href: '/' },
     { label: headerMessages.menuLessons, href: '/lessons' },
+    ...(canViewCalendar(user) ? [{ label: headerMessages.menuCalendar, href: '/calendar' }] : []),
     { label: headerMessages.menuBands, href: '/bands' },
     { label: headerMessages.menuVideos, href: '/videos' },
     { label: headerMessages.menuNews, href: '/news' },
@@ -86,6 +88,7 @@ export function Header() {
   const tabColors: Record<string, string> = {
     '/': '#b8b8b8',
     '/lessons': '#fabe00',
+    '/calendar': '#8ecae6',
     '/bands': '#7bae37',
     '/videos': '#e99a9a',
     '/news': '#8ecae6',
@@ -101,6 +104,7 @@ export function Header() {
       try {
         const response = await fetch(apiUrl('auth/status/'), {
           credentials: 'include',
+          cache: 'no-store',
         });
 
         let data: unknown = null;
@@ -121,6 +125,7 @@ export function Header() {
           && 'username' in data && typeof data.username === 'string') {
           setUser({
             username: data.username,
+            canViewCalendar: 'can_view_calendar' in data && data.can_view_calendar === true,
             isSuperuser: 'is_superuser' in data && data.is_superuser === true,
             groups: 'groups' in data && Array.isArray(data.groups)
               ? data.groups.filter((group): group is string => typeof group === 'string') : [],
@@ -139,7 +144,7 @@ export function Header() {
     };
 
     fetchAuthStatus();
-  }, [searchParams]);
+  }, [searchParams, pathname]);
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -476,12 +481,14 @@ export function Header() {
                 onSuccess={() => {
                   fetch(`${API_BASE}/auth/status/`, {
                     credentials: "include",
+                    cache: "no-store",
                   })
                     .then((res) => res.json())
                     .then((data) => {
                       if (data.is_authenticated) {
                         setUser({
                           username: data.username,
+                          canViewCalendar: data.can_view_calendar === true,
                           isSuperuser: data.is_superuser,
                           groups: data.groups ?? [],
                         });
@@ -534,6 +541,7 @@ export function Header() {
                   closeLogout();
 
                   const protectedPaths = [
+                    '/calendar',
                     '/press',
                     '/admin-dashboard',
                   ];

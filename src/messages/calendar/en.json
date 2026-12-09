@@ -1,0 +1,11 @@
+{
+  "title": "Calendar", "timezone": "All times are Europe/Berlin local time.",
+  "teacher": "Teacher", "participant": "Participant", "course": "Course", "location": "Location",
+  "all": "All", "loading": "Loading lessons…", "empty": "No lessons in this period.",
+  "error": "The calendar could not be loaded.", "denied": "You no longer have access to this calendar. Please sign in again if needed.",
+  "retry": "Try again", "cancelled": "Cancelled", "unassigned": "Unassigned",
+  "participants": "Participants", "myParticipation": "You are a participant in this lesson.",
+  "details": "Lesson details", "close": "Close details", "today": "Today",
+  "month": "Month", "week": "Week", "day": "Day", "list": "List",
+  "previous": "Previous period", "next": "Next period"
+}

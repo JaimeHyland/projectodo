@@ -10,9 +10,11 @@
     "test:guestbook": "node tests/run-guestbook-tests.cjs",
     "test:videos": "node tests/run-videos-tests.cjs",
     "test:news": "node tests/run-news-tests.cjs",
-    "test:press": "node tests/run-press-tests.cjs"
+    "test:press": "node tests/run-press-tests.cjs",
+    "test:calendar": "node tests/run-calendar-tests.cjs"
   },
   "dependencies": {
+    "@fullcalendar/react": "7.1.5",
     "@tiptap/pm": "3.35.1",
     "@tiptap/react": "3.35.1",
     "@tiptap/starter-kit": "3.35.1",
@@ -24,7 +26,8 @@
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-draggable": "^4.5.0",
-    "react-icons": "^5.7.0"
+    "react-icons": "^5.7.0",
+    "temporal-polyfill": "1.0.9"
   },
   "devDependencies": {
     "@playwright/test": "^1.59.1",
