@@ -1,0 +1,751 @@
+{
+  "schema_version": 1,
+  "batch_id": "d82814a7-ab48-4a11-a778-9d4156f3cb0d",
+  "news": [
+    {
+      "id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+      "headline_translations": {
+        "de": "Lorem ipsum dolor sit amet - consectetur adipiscing elit",
+        "en": "Music services, from the first idea to the next step",
+        "es": "Lorem ipsum dolor sit amet - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "en": "A practical overview of live music, recording, equipment and instrumental tuition",
+        "es": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><h2>Different starting points, one conversation</h2><p>A family celebration, a first recording and a new interest in playing an instrument have something in common: each begins with an idea that needs a practical next step. This sample article brings Projectodo's existing areas of work into one overview, showing how an extended service story can sit alongside shorter website notices.</p><p>The aim is to help a reader recognise the right subject for an initial enquiry. It does not announce a new package or promise that every service belongs in every project. Live performance, recording, equipment rental and tuition involve different decisions, and the useful starting point depends on what the reader hopes to achieve.</p><h2>Live music that fits its setting</h2><p>For an event, the first questions concern the occasion and the role of the music. Is it intended to welcome guests, accompany conversation or become the main focus? The size of an ensemble is one part of that discussion, together with the available space, musical preferences and the practical shape of the occasion.</p><p>Projectodo's existing website describes musicians in different ensemble sizes. In an actual enquiry, dates, repertoire and the proposed line-up would need to be discussed separately. This example deliberately avoids naming performers, venues or customers.</p><h2>Giving a recording idea a direction</h2><p>A recording project may begin with a song, a voice or an arrangement that is still taking shape. Before deciding how to record it, it helps to describe what the recording is for. A working reference for rehearsal and material intended for publication may call for different priorities.</p><p>That early conversation can identify the material already available, the people involved and the decisions that remain open. The purpose is to make the brief clearer, rather than to make promises about a particular sound, a delivery date or a finished release.</p><h2>Equipment and lessons have their own questions</h2><p>For sound equipment, the intended use and setting matter. Speech, music and a combination of the two each raise practical questions about microphones, connections and the space in which listeners will hear them. No particular equipment inventory or rental availability is announced here.</p><p>For guitar and ukulele tuition, a useful question is what the learner would like to play. A beginner's first accompaniment and an experienced player's technical goal provide different starting points. Projectodo's existing teaching offer includes individual and small-group tuition in Berlin.</p><h2>A useful first enquiry</h2><ul><li>Describe the idea in a few sentences.</li><li>Explain the setting and the role of the music.</li><li>List any dates or practical constraints that need discussion.</li><li>Say which questions are still open.</li></ul><p>This overview is intended as an example of a longer website article. Any real project would require its own discussion of scope, availability and conditions. The accompanying images remain illustrative sample photographs rather than evidence of particular Projectodo projects.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.280Z",
+      "available_from": "2026-11-23",
+      "available_until": "2027-01-06",
+      "created_at": "2026-12-07T13:14:06.287Z",
+      "updated_at": "2026-12-07T13:14:06.287Z",
+      "images": [
+        {
+          "id": 1,
+          "article_id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (top)",
+            "en": "Random sample photograph (top)",
+            "es": "Fotografia de ejemplo aleatoria (top)"
+          },
+          "position": "top",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "id": 2,
+          "article_id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-middle/900/600",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (middle)",
+            "en": "Random sample photograph (middle)",
+            "es": "Fotografia de ejemplo aleatoria (middle)"
+          },
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": true
+        },
+        {
+          "id": 3,
+          "article_id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+          "number": 3,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (bottom)",
+            "en": "Random sample photograph (bottom)",
+            "es": "Fotografia de ejemplo aleatoria (bottom)"
+          },
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": {
+        "number": 1,
+        "article_id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+        "starts_on": "2026-12-05",
+        "ends_on": "2026-12-14"
+      }
+    },
+    {
+      "id": "1a477364-6dc2-46b6-bef7-e09b4430206e",
+      "headline_translations": {
+        "de": "Consectetur adipiscing elit - consectetur adipiscing elit",
+        "en": "A small ensemble can change the atmosphere",
+        "es": "Consectetur adipiscing elit - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "en": "Thinking about the role of music before choosing the line-up",
+        "es": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>A welcome, a shared meal and a moment of focused listening call for different kinds of musical presence. This sample story presents smaller ensembles as a subject for discussion, without announcing a particular performance.</p><p>An initial enquiry can describe the occasion, the room and the atmosphere the organiser has in mind. The proposed musicians, repertoire and date would then be considered separately. No artist, venue or customer is associated with this example.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.358Z",
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.364Z",
+      "updated_at": "2026-12-07T13:14:06.364Z",
+      "images": [
+        {
+          "id": 4,
+          "article_id": "1a477364-6dc2-46b6-bef7-e09b4430206e",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-portrait/600/900",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (portrait)",
+            "en": "Random sample photograph (portrait)",
+            "es": "Fotografia de ejemplo aleatoria (portrait)"
+          },
+          "position": "top",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": {
+        "number": 2,
+        "article_id": "1a477364-6dc2-46b6-bef7-e09b4430206e",
+        "starts_on": null,
+        "ends_on": null
+      }
+    },
+    {
+      "id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+      "headline_translations": {
+        "de": "Sed do eiusmod tempor - consectetur adipiscing elit",
+        "en": "One musical idea, three ways to develop it",
+        "es": "Sed do eiusmod tempor - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.",
+        "en": "An exploratory format connecting rehearsal, recording and listening",
+        "es": "Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><h2>A project concept rather than a programme</h2><p>This example imagines a small collaborative format built around a single musical idea. The starting point could be a melody, an accompaniment or a short arrangement. The interest lies in following how that idea changes when it is played, recorded and heard back.</p><p>The concept is deliberately open. There are no confirmed participants, partners, dates or funding arrangements. It is an editorial example of how a project-led announcement might differ from a straightforward service description.</p><ol><li><strong>Rehearse:</strong> explore the arrangement and identify one manageable goal.</li><li><strong>Record:</strong> capture a working reference if that helps the project.</li><li><strong>Listen:</strong> compare the original intention with what can actually be heard.</li></ol><p>A future discussion would need to cover responsibilities, permissions, practical conditions and any intended use of recorded material. A working recording should not be presented as a public release unless that purpose has been agreed.</p><h2>Leaving room for the next decision</h2><p>A short account of an idea can invite useful questions without implying that an event has already been organised. This article uses headings, paragraphs and a numbered list to demonstrate that approach; its images remain separate presentation elements.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.375Z",
+      "available_from": "2026-12-07",
+      "available_until": "2026-12-07",
+      "created_at": "2026-12-07T13:14:06.382Z",
+      "updated_at": "2026-12-07T13:14:06.382Z",
+      "images": [
+        {
+          "id": 5,
+          "article_id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-wide/1200/400",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (wide)",
+            "en": "Random sample photograph (wide)",
+            "es": "Fotografia de ejemplo aleatoria (wide)"
+          },
+          "position": "middle",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "id": 6,
+          "article_id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (small)",
+            "en": "Random sample photograph (small)",
+            "es": "Fotografia de ejemplo aleatoria (small)"
+          },
+          "position": "bottom",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": {
+        "number": 3,
+        "article_id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+        "starts_on": "2026-12-07",
+        "ends_on": "2026-12-07"
+      }
+    },
+    {
+      "id": "b2bcf05c-cfd0-45cd-83d4-75a0cc85deb9",
+      "headline_translations": {
+        "de": "Ut labore et dolore magna aliqua - consectetur adipiscing elit",
+        "en": "Before the first take: making a recording brief useful",
+        "es": "Ut labore et dolore magna aliqua - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.",
+        "en": "A longer guide to discussing purpose, preparation and the next production decision",
+        "es": "Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><h2>Begin with the purpose</h2><p>The word recording can describe very different ambitions. Someone may want a reference for rehearsal, an early version of a song or material intended for later publication. This sample article looks at the questions that help clarify a brief before anyone treats those ambitions as the same assignment.</p><p>The first conversation need not settle every creative choice. It should establish what the material is, why the recording would be useful and which decisions are still open. That gives the participants a shared description of the task rather than a collection of technical terms.</p><h2>Describe what already exists</h2><p>A project might start with written material, a phone recording, a partial arrangement or simply an idea that is easiest to demonstrate by playing it. Describing that starting point helps identify what needs preparation and what is meant to be discovered during the work.</p><p>A list of voices and instruments can also reveal practical questions early. It may show where an arrangement is settled and where a part remains provisional. Such a list is a planning aid, not a promise about the number of people or equipment available for an actual session.</p><h2>Separate a reference from a release</h2><p>A working recording can be useful precisely because it is not the final result. It allows people to compare ideas, rehearse a change or hear an arrangement from a listener's perspective. Treating every reference as a finished release can distract from the decision it was made to support.</p><p>If publication is an intended goal, that purpose should be explicit. The people involved would need to agree what may be used, how credits should be handled and who makes the relevant decisions. This example does not announce any actual release or claim that such agreements are already in place.</p><h2>Make preparation manageable</h2><p>Preparation is easier to discuss when the brief distinguishes essential material from optional ideas. A project can identify the sections that need attention first and keep alternative approaches as questions for later. The point is to create a practical order for discussion rather than to remove room for musical discovery.</p><ul><li>Identify the material and its intended use.</li><li>Describe the voices and instruments being considered.</li><li>Explain which arrangements are settled and which remain open.</li><li>List reference material that the participants are allowed to share.</li><li>Note any practical constraints that require a separate agreement.</li></ul><h2>Listening is part of the process</h2><p>Hearing a recorded idea back can reveal a different balance from the one experienced while playing. An accompaniment may feel too busy, a pause may need more space or a phrase may communicate more clearly with a simpler arrangement. These observations can guide the next conversation without implying that one approach suits every piece.</p><p>A useful listening discussion connects comments to the original purpose. If the task was to compare arrangements, the question is what the comparison reveals. If the task was a rehearsal reference, the question is whether it helps the musicians work. That keeps the feedback relevant to the brief.</p><h2>Agree the next step</h2><p>After an initial reference, the next decision might concern another take, a change in instrumentation or further production work. It may also be a decision to pause and prepare more material. In a real project, the scope and conditions of that next step would be discussed individually.</p><p>This article illustrates an extended editorial format for Projectodo's recording and music-production subject area. It intentionally contains no equipment list, named session, customer testimonial or commitment to a turnaround time. It is a presentation example, not a report of work that has taken place.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.394Z",
+      "available_from": "2026-12-06",
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.399Z",
+      "updated_at": "2026-12-07T13:14:06.399Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "3bc44c18-694a-4de7-827c-20940975ba95",
+      "headline_translations": {
+        "de": "Ut enim ad minim veniam - consectetur adipiscing elit",
+        "en": "Good sound starts with the setting",
+        "es": "Ut enim ad minim veniam - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "en": "The practical questions behind an equipment enquiry",
+        "es": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>Before discussing sound equipment, it helps to describe where and how it would be used. Speech, live music and background playback place different demands on the same room. The number of participants and available connections are useful details to raise early.</p><ul><li>What needs to be heard: speech, music or both?</li><li>How is the space arranged?</li><li>Which instruments or microphones are being considered?</li><li>What practical conditions need to be checked?</li></ul><p>Projectodo's existing services include sound-equipment rental. This example introduces that subject without announcing new stock, promising a particular device or stating that delivery or technical staffing is included. An actual request would need a separate discussion of requirements, availability and conditions.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.402Z",
+      "available_from": null,
+      "available_until": "2026-12-21",
+      "created_at": "2026-12-07T13:14:06.407Z",
+      "updated_at": "2026-12-07T13:14:06.407Z",
+      "images": [
+        {
+          "id": 7,
+          "article_id": "3bc44c18-694a-4de7-827c-20940975ba95",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-portrait/600/900",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (portrait)",
+            "en": "Random sample photograph (portrait)",
+            "es": "Fotografia de ejemplo aleatoria (portrait)"
+          },
+          "position": "top",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "id": 8,
+          "article_id": "3bc44c18-694a-4de7-827c-20940975ba95",
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-wide/1200/400",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (wide)",
+            "en": "Random sample photograph (wide)",
+            "es": "Fotografia de ejemplo aleatoria (wide)"
+          },
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": false
+        },
+        {
+          "id": 9,
+          "article_id": "3bc44c18-694a-4de7-827c-20940975ba95",
+          "number": 3,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (small)",
+            "en": "Random sample photograph (small)",
+            "es": "Fotografia de ejemplo aleatoria (small)"
+          },
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "49837b7e-8506-486c-8e32-e582121b2fa0",
+      "headline_translations": {
+        "de": "Quis nostrud exercitation ullamco - consectetur adipiscing elit",
+        "en": "Planning live music around the occasion",
+        "es": "Quis nostrud exercitation ullamco - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "en": "An extended look at atmosphere, ensemble size and the conversations before a performance",
+        "es": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><h2>Start with what the music should do</h2><p>An event organiser can describe a musical idea in several ways: a style, an instrument, an ensemble size or a song that captures the right feeling. Another useful starting point is the role of the music itself. Should it mark an arrival, accompany a conversation or create a moment when everybody listens?</p><p>This longer sample article develops that question as an editorial story. It does not announce a concert, identify a customer or suggest that any musicians have been booked. The purpose is to explore how a substantial article can give context to Projectodo's existing live-music services.</p><h2>An atmosphere is more than a label</h2><p>Words such as relaxed, celebratory or intimate can help begin a discussion, but they leave room for interpretation. An organiser may find it useful to explain what guests will be doing while the music is heard. That description can say more about the intended atmosphere than a genre name on its own.</p><p>Musical preferences still matter. They can provide reference points for a conversation about repertoire and approach. In an actual project, however, those preferences would need to be discussed with the proposed performers rather than treated as a guaranteed programme.</p><h2>Think about the shape of the occasion</h2><p>A welcome and a seated listening moment may happen during the same occasion but need different musical treatment. Describing the sequence of the event can reveal where music is central and where it should leave space. It can also identify moments that require a practical pause or a change in the room.</p><p>An outline need not become a detailed running order at the first enquiry. Its value is to show the intended flow and make open questions visible. Times, breaks and any changes of setting would be matters for a separate agreement in a real booking.</p><h2>Ensemble size is part of a wider discussion</h2><p>Projectodo's existing website presents musicians in a range of ensemble sizes. Choosing among them is not simply a question of making the group larger or smaller. The musical role, the available space and the preferences of the organiser all belong in the discussion.</p><p>A small ensemble can offer a particular kind of musical presence, while a different arrangement may suit another occasion. This article does not claim that a specific line-up, instrument combination or named performer is currently available. It illustrates questions to ask rather than a catalogue of bookable packages.</p><h2>The room has a voice too</h2><p>A room influences how listeners experience sound. Its layout affects where people gather and how a performance relates to conversation. Describing the intended space helps the participants identify practical questions that might otherwise emerge late in planning.</p><p>Information about access, positions and existing connections can be useful even before a technical arrangement is proposed. Those details should be checked for the particular location. No venue or technical assessment is implied by the sample images accompanying this article.</p><h2>Make the first enquiry clear</h2><ol><li><strong>The occasion:</strong> describe what is being planned and the role of the music.</li><li><strong>The setting:</strong> explain the room or intended space and approximate audience.</li><li><strong>The preferences:</strong> share musical reference points without assuming a fixed programme.</li><li><strong>The practical questions:</strong> note dates, access and matters that still need discussion.</li></ol><p>A concise description gives the conversation a useful starting point. It also makes it easier to distinguish an initial idea from a confirmed arrangement. A booking would require agreement on the performers, repertoire, scope and conditions, none of which is established by this example.</p><h2>Leave room for the performers' perspective</h2><p>Musicians may identify questions that an organiser has not considered. The way a piece is arranged, the balance between instruments or the transition from one part of an occasion to another can all be relevant to the result. A planning conversation should allow space for that perspective.</p><p>This does not mean every decision needs to be made at once. It means recognising which questions depend on the people who will perform and which can be described beforehand. Keeping that distinction clear helps an enquiry stay practical.</p><h2>A story that supports the next conversation</h2><p>A longer website article can give a reader language for describing an idea. It can explain a subject, show a sequence of questions and link musical considerations to practical planning. That is different from reporting a completed performance or announcing a confirmed public event.</p><p>This sample deliberately remains within that editorial role. It names no venue, date, partner, customer or artist, and makes no claims about outcomes or past achievements. Any future announcement would need to replace the hypothetical framing with details that have actually been agreed.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><h3>Ut labore et dolore magna aliqua</h3><ul><li>Lorem ipsum dolor sit amet.</li><li>Consectetur adipiscing elit.</li><li>Sed do eiusmod tempor incididunt.</li></ul><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><blockquote><p><strong>Lorem ipsum dolor sit amet</strong>, <em>consectetur adipiscing elit</em>. Ut enim ad minim veniam.</p></blockquote><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.418Z",
+      "available_from": "2026-12-08",
+      "available_until": "2026-12-28",
+      "created_at": "2026-12-07T13:14:06.422Z",
+      "updated_at": "2026-12-07T13:14:06.422Z",
+      "images": [
+        {
+          "id": 10,
+          "article_id": "49837b7e-8506-486c-8e32-e582121b2fa0",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (top)",
+            "en": "Random sample photograph (top)",
+            "es": "Fotografia de ejemplo aleatoria (top)"
+          },
+          "position": "top",
+          "alignment": "right",
+          "collapsed": true
+        },
+        {
+          "id": 11,
+          "article_id": "49837b7e-8506-486c-8e32-e582121b2fa0",
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (bottom)",
+            "en": "Random sample photograph (bottom)",
+            "es": "Fotografia de ejemplo aleatoria (bottom)"
+          },
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "5640d2c3-740a-4132-a955-7a4585ab8b1a",
+      "headline_translations": {
+        "de": "Duis aute irure dolor - consectetur adipiscing elit",
+        "en": "A first accompaniment, one step at a time",
+        "es": "Duis aute irure dolor - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "en": "A short note on starting guitar or ukulele",
+        "es": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+      },
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>A familiar song can be a useful starting point for a learner's first accompaniment. This short example introduces Projectodo's guitar and ukulele tuition without announcing new classes or available places. Individual goals, suitable starting material and any lesson arrangements would be discussed separately.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.430Z",
+      "available_from": "2026-12-14",
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.434Z",
+      "updated_at": "2026-12-07T13:14:06.434Z",
+      "images": [
+        {
+          "id": 12,
+          "article_id": "5640d2c3-740a-4132-a955-7a4585ab8b1a",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "alt_translations": {
+            "de": "Zufaelliges Beispielfoto (small)",
+            "en": "Random sample photograph (small)",
+            "es": "Fotografia de ejemplo aleatoria (small)"
+          },
+          "position": "bottom",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "993774a0-a050-4827-a66a-974a35583488",
+      "headline_translations": {
+        "de": "Excepteur sint occaecat cupidatat - consectetur adipiscing elit",
+        "en": "A clear voice needs a clear brief",
+        "es": "Excepteur sint occaecat cupidatat - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {},
+      "body_translations": {
+        "de": "<h2>Consectetur adipiscing elit</h2><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit.</p><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>A spoken recording starts with the message and the listener. Before thinking about production choices, it helps to know what the text needs to communicate and where the finished material would be heard.</p><p>This example presents voice recording as one possible subject within Projectodo's recording services. It does not identify a speaker, customer or campaign, and does not announce a completed production. Script preparation, permissions and the scope of any work would need to be agreed for an actual project.</p>",
+        "es": "<h2>Sed do eiusmod tempor</h2><p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit.</p><p>Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit. Integer in mauris eu nibh euismod gravida. Duis ac tellus et risus vulputate vehicula. Donec lobortis risus a elit. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>"
+      },
+      "published": true,
+      "published_at": "2026-12-07T13:14:06.439Z",
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.444Z",
+      "updated_at": "2026-12-07T13:14:06.444Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "3c500701-5ca8-41d5-ba09-77d28775763b",
+      "headline_translations": {
+        "de": "Nulla gravida orci a odio - consectetur adipiscing elit",
+        "en": "A musical idea worth exploring",
+        "es": "Nulla gravida orci a odio - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "en": "An early editorial sketch",
+        "es": "Ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "body_translations": {
+        "de": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>This brief draft explores a possible story about turning a musical idea into a practical next step. No activity, collaboration or booking has been confirmed.</p>",
+        "es": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>"
+      },
+      "published": false,
+      "published_at": null,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.626Z",
+      "updated_at": "2026-12-07T13:30:34.627Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "188eae55-9d2a-430a-ad87-2b9ddeb9fc28",
+      "headline_translations": {
+        "de": "Integer in mauris eu nibh - consectetur adipiscing elit",
+        "en": "Finding a personal starting point on guitar",
+        "es": "Integer in mauris eu nibh - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "en": "A draft introduction to learning through manageable goals",
+        "es": "Ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "body_translations": {
+        "de": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><p>A learner's first aim might be a simple accompaniment, a song they enjoy or a technique they want to understand. This draft introduces guitar tuition through that personal starting point rather than through promises about speed or results.</p><p>Projectodo's existing teaching offer includes individual and small-group lessons in Berlin. Any lesson plan, timetable or availability would be discussed separately; this article does not announce a new course.</p>",
+        "es": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>"
+      },
+      "published": false,
+      "published_at": null,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.642Z",
+      "updated_at": "2026-12-07T13:30:34.642Z",
+      "images": [
+        {
+          "id": 13,
+          "article_id": "188eae55-9d2a-430a-ad87-2b9ddeb9fc28",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "alt_translations": {
+            "de": "Lorem ipsum 1",
+            "en": "Illustrative sample photograph",
+            "es": "Lorem ipsum 1"
+          },
+          "position": "top",
+          "alignment": "left",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "20ce386c-8183-479e-bcd7-98a13a3a74fc",
+      "headline_translations": {
+        "de": "Donec lobortis risus a elit - consectetur adipiscing elit",
+        "en": "Playing together, listening differently",
+        "es": "Donec lobortis risus a elit - sed do eiusmod tempor"
+      },
+      "subheadline_translations": {
+        "de": "Sed do eiusmod tempor. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "en": "A workshop concept that leaves the practical details open",
+        "es": "Ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "body_translations": {
+        "de": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>",
+        "en": "<p><em>Illustrative article for the website presentation; no new booking, partnership or confirmed activity is being announced.</em></p><h2>An idea for discussion</h2><p>This draft explores a possible introductory session using simple rhythms and accompaniment patterns on guitar or ukulele. Its emphasis would be on trying a short musical idea together and listening to how the parts fit.</p><p>The outline is intentionally provisional. It does not name a teacher, participant, partner, location or date. It should not be read as a bookable workshop or a confirmed addition to the teaching programme.</p><ul><li>Begin with a simple rhythm that can be shared.</li><li>Introduce an accompaniment pattern at an appropriate level.</li><li>Listen to how the parts support one another.</li><li>Discuss what would make a useful next step.</li></ul><p>Before an activity of this kind could be announced, the intended participants, instruments, group size and practical conditions would need to be agreed. The accompanying photographs are existing sample images retained to demonstrate the article layout; they do not document a Projectodo workshop.</p>",
+        "es": "<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>"
+      },
+      "published": false,
+      "published_at": null,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.696Z",
+      "updated_at": "2026-12-07T13:30:34.696Z",
+      "images": [
+        {
+          "id": 14,
+          "article_id": "20ce386c-8183-479e-bcd7-98a13a3a74fc",
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "alt_translations": {
+            "de": "Lorem ipsum 1",
+            "en": "Illustrative sample photograph",
+            "es": "Lorem ipsum 1"
+          },
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": false
+        },
+        {
+          "id": 15,
+          "article_id": "20ce386c-8183-479e-bcd7-98a13a3a74fc",
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "alt_translations": {
+            "de": "Lorem ipsum 2",
+            "en": "Illustrative sample photograph",
+            "es": "Lorem ipsum 2"
+          },
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    }
+  ],
+  "press": [
+    {
+      "id": "52a04e02-85bf-4a26-9bb5-a1a5a1696e2c",
+      "release_group": "ebef2d6c-0281-4bb8-9221-9f6fbccc6778",
+      "locale": "en",
+      "headline": "Projectodo brings music services together",
+      "subheadline": "Live performance, recording, equipment and tuition in one service overview",
+      "issue_date": "2026-12-07",
+      "dateline": "Berlin",
+      "category": "Company news",
+      "embargo_at": "2026-12-06T11:00:00Z",
+      "available_from": null,
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Illustrative announcement for presentation purposes. No new contract, event or partnership is being announced.</em></p><p>Projectodo combines services for people who make music and people who bring it to an audience. Its offering spans musicians for events, sound equipment rental, recording and music production, alongside guitar and ukulele tuition.</p><h2>From the first idea to the next step</h2><p>A private celebration, an initial recording idea and a first instrumental lesson all start with different questions. This service overview provides a clear introduction to those areas without treating every enquiry as the same project.</p><ul><li><strong>Live music:</strong> discuss the occasion, atmosphere and suitable ensemble.</li><li><strong>Recording and production:</strong> establish the material, intended audience and desired result.</li><li><strong>Equipment:</strong> identify the setting and practical sound requirements.</li><li><strong>Tuition:</strong> choose a starting point for guitar or ukulele, whether beginning or developing existing skills.</li></ul><p>The common thread is a practical conversation about what is needed. Specific dates, availability and project scope would be agreed separately.</p>",
+      "contact": "Projectodo — Press enquiries\ninfo@projectodo.de",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo brings together live music for events, sound equipment rental, and recording and music production services. It also offers guitar and ukulele lessons in Berlin for beginners and advanced players, with individual and small-group tuition.</p>",
+      "created_at": "2026-12-07T18:27:33.083Z",
+      "updated_at": "2026-12-07T18:27:33.083Z",
+      "photographs": [
+        {
+          "id": "7631ba50-a1f0-4f65-838d-95f92d3d5432",
+          "release_id": "52a04e02-85bf-4a26-9bb5-a1a5a1696e2c",
+          "label": "Guitar playing — Jefferson Santos / Unsplash · Illustrative stock image",
+          "external_url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        }
+      ]
+    },
+    {
+      "id": "3eba6bdb-97e8-4294-831d-8c87d65fb862",
+      "release_group": "ebef2d6c-0281-4bb8-9221-9f6fbccc6778",
+      "locale": "de",
+      "headline": "Projectodo bündelt Angebote rund um Musik",
+      "subheadline": "Live-Musik, Aufnahmen, Tontechnik und Unterricht im Überblick",
+      "issue_date": "2026-12-07",
+      "dateline": "Berlin",
+      "category": "Unternehmensnachrichten",
+      "embargo_at": "2026-12-06T11:00:00Z",
+      "available_from": "2026-12-07",
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Beispieltext zur Veranschaulichung. Es werden keine neuen Aufträge, Veranstaltungen oder Partnerschaften angekündigt.</em></p><p>Projectodo verbindet Angebote für Menschen, die Musik machen, und für Menschen, die Musik einem Publikum näherbringen möchten. Dazu gehören Musiker für Veranstaltungen, der Verleih von Tontechnik, Tonaufnahmen und Musikproduktionen sowie Gitarren- und Ukulelenunterricht.</p><h2>Von der ersten Idee zum nächsten Schritt</h2><p>Eine private Feier, eine erste Aufnahmeidee und die erste Unterrichtsstunde beginnen mit unterschiedlichen Fragen. Dieser Überblick stellt die einzelnen Bereiche vor, ohne jede Anfrage als dasselbe Projekt zu behandeln.</p><ul><li><strong>Live-Musik:</strong> Anlass, Atmosphäre und passende Besetzung besprechen.</li><li><strong>Aufnahme und Produktion:</strong> Material, Zielgruppe und gewünschtes Ergebnis klären.</li><li><strong>Tontechnik:</strong> Rahmen und praktische Anforderungen an den Klang bestimmen.</li><li><strong>Unterricht:</strong> einen passenden Einstieg für Gitarre oder Ukulele finden, für Anfänger ebenso wie für Fortgeschrittene.</li></ul><p>Am Anfang steht ein praktisches Gespräch über den jeweiligen Bedarf. Konkrete Termine, Verfügbarkeit und Leistungsumfang würden gesondert vereinbart.</p>",
+      "contact": "Projectodo — Presseanfragen\ninfo@projectodo.de",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo bietet Live-Musik für Veranstaltungen, den Verleih von Tontechnik sowie Leistungen für Tonaufnahmen und Musikproduktionen. Zum Angebot gehören außerdem Gitarren- und Ukulelenunterricht in Berlin für Anfänger und Fortgeschrittene, im Einzelunterricht oder in kleinen Gruppen.</p>",
+      "created_at": "2026-12-07T18:27:33.148Z",
+      "updated_at": "2026-12-07T18:27:33.148Z",
+      "photographs": [
+        {
+          "id": "4680d866-4c0e-4806-bc1e-f051547a001e",
+          "release_id": "3eba6bdb-97e8-4294-831d-8c87d65fb862",
+          "label": "Gitarrenspiel — Jefferson Santos / Unsplash · Symbolisches Archivbild",
+          "external_url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        }
+      ]
+    },
+    {
+      "id": "bc9d5989-40a5-4877-accd-10c5ecb098e2",
+      "release_group": "f8e9b87a-333a-4124-abae-1cda87a8e313",
+      "locale": "en",
+      "headline": "Small ensembles, a personal atmosphere",
+      "subheadline": "An editorial approach to presenting live music for celebrations",
+      "issue_date": "2026-12-05",
+      "dateline": "",
+      "category": "Live music",
+      "embargo_at": "2026-12-04T11:00:00Z",
+      "available_from": null,
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Illustrative announcement. This text does not announce a booked performance or a confirmed event.</em></p><p>Some occasions call for music that feels close to the room: a welcome, a conversation between guests or a shared moment during a celebration. This sample announcement explores how Projectodo could present smaller ensembles as an option for that setting.</p><h2>Start with the occasion</h2><p>Rather than naming an artist or promising a fixed programme, the story starts with the event itself. What atmosphere should the music create? When should it come forward, and when should it leave space for conversation?</p><blockquote><p>The right starting point is the occasion, the room and the people listening.</p></blockquote><h3>Questions for an initial enquiry</h3><ol><li>Describe the occasion and approximate audience.</li><li>Outline the available space and the role of the music.</li><li>Discuss musical preferences and any practical requirements.</li></ol><p>Projectodo already presents musicians in a range of ensemble sizes. Any proposed line-up, repertoire or date would remain subject to a separate agreement. No venue, customer or performer is named in this example.</p>",
+      "contact": "",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo brings together live music for events, sound equipment rental, and recording and music production services. It also offers guitar and ukulele lessons in Berlin for beginners and advanced players, with individual and small-group tuition.</p>",
+      "created_at": "2026-12-07T18:27:33.160Z",
+      "updated_at": "2026-12-07T18:27:33.160Z",
+      "photographs": [
+        {
+          "id": "78c76f93-db20-4c2b-83ad-bcc32d9bd549",
+          "release_id": "bc9d5989-40a5-4877-accd-10c5ecb098e2",
+          "label": "Microphone — Bogomil Mihaylov / Unsplash · Illustrative stock image",
+          "external_url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        }
+      ]
+    },
+    {
+      "id": "6d61d250-06f8-4b5c-b717-10d5cb89271d",
+      "release_group": "8e5405a5-0d30-455b-91d0-d2122bcfb4f4",
+      "locale": "es",
+      "headline": "De la primera toma a una idea con forma",
+      "subheadline": "Una propuesta de relato para los servicios de grabación y producción musical",
+      "issue_date": "2026-12-03",
+      "dateline": "Berlín",
+      "category": "Grabación y producción",
+      "embargo_at": "2026-12-02T11:00:00Z",
+      "available_from": "2026-12-03",
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Comunicado ilustrativo para esta presentación. No describe una sesión realizada, un lanzamiento confirmado ni un encargo de un cliente.</em></p><p>Una canción, una voz o una idea musical pueden necesitar primero algo sencillo: un objetivo claro para la grabación. Este ejemplo propone presentar los servicios de grabación y producción de Projectodo desde ese punto de partida, antes de hablar de equipos o resultados.</p><h2>Definir qué se quiere escuchar</h2><p>El planteamiento comienza con el material disponible y el uso previsto de la grabación. Una maqueta de trabajo y una pieza destinada a publicación no plantean necesariamente las mismas necesidades. Acordar ese propósito ayuda a dar sentido a las decisiones posteriores.</p><h3>Un posible recorrido de trabajo</h3><ul><li><strong>Preparación:</strong> revisar la idea, el material y las prioridades.</li><li><strong>Grabación:</strong> definir qué voces o instrumentos se necesitan y cómo organizar las tomas.</li><li><strong>Desarrollo:</strong> valorar los siguientes pasos de producción en función del proyecto.</li></ul><p>El alcance concreto, los plazos y las condiciones se estudiarían de forma individual. No se anuncian aquí instalaciones nuevas, equipo adquirido ni colaboraciones con artistas.</p><p>Las fotografías son imágenes de archivo utilizadas únicamente para ilustrar el tema; no muestran instalaciones de Projectodo ni una sesión vinculada a la empresa.</p>",
+      "contact": "Projectodo — Consultas de prensa\ninfo@projectodo.de",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo ofrece música en directo para eventos, alquiler de equipos de sonido y servicios de grabación y producción musical. Su oferta incluye también clases de guitarra y ukelele en Berlín para principiantes y estudiantes avanzados, de forma individual o en grupos reducidos.</p>",
+      "created_at": "2026-12-07T18:27:33.172Z",
+      "updated_at": "2026-12-07T18:27:33.172Z",
+      "photographs": [
+        {
+          "id": "9e4ed4ea-a333-4bd1-b7ee-d3de69dc861a",
+          "release_id": "6d61d250-06f8-4b5c-b717-10d5cb89271d",
+          "label": "Estudio de grabación — Caught In Joy / Unsplash · Imagen de archivo ilustrativa",
+          "external_url": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        },
+        {
+          "id": "b5f97e63-ed0e-492e-b1a9-b88f9bc0b141",
+          "release_id": "6d61d250-06f8-4b5c-b717-10d5cb89271d",
+          "label": "Micrófono — Bogomil Mihaylov / Unsplash · Imagen de archivo ilustrativa",
+          "external_url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        }
+      ]
+    },
+    {
+      "id": "986293f6-46c6-476d-9a61-678b3417204a",
+      "release_group": "dc1eb0ca-cefc-41e6-b8d9-d6b9c35b50cd",
+      "locale": "de",
+      "headline": "Tontechnik passend zum Anlass planen",
+      "subheadline": "",
+      "issue_date": "2026-12-01",
+      "dateline": "",
+      "category": "Tontechnik",
+      "embargo_at": "2026-11-30T11:00:00Z",
+      "available_from": null,
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Beispiel einer Servicemitteilung. Es wird weder eine neue Geräteanschaffung noch ein konkreter Vermietungsauftrag bekannt gegeben.</em></p><p>Beim Verleih von Tontechnik beginnt eine sinnvolle Planung mit dem Einsatz: Soll Sprache verständlich übertragen werden, steht Musik im Mittelpunkt oder muss beides zusammenpassen? Dieses Beispiel stellt Fragen vor, mit denen sich eine Anfrage an Projectodo vorbereiten lässt.</p><ul><li>Art und Größe des vorgesehenen Raums</li><li>Zahl der Mitwirkenden und benötigte Mikrofone</li><li>Rolle von Sprache und Musik im Ablauf</li><li>Vorhandene Anschlüsse und organisatorische Rahmenbedingungen</li></ul><p>Erst danach lassen sich Anforderungen und möglicher Umfang besprechen. Bestimmte Geräte, verfügbare Stückzahlen, Lieferleistungen oder Preise werden mit diesem Text nicht zugesagt.</p>",
+      "contact": "Projectodo — Presseanfragen\ninfo@projectodo.de",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo bietet Live-Musik für Veranstaltungen, den Verleih von Tontechnik sowie Leistungen für Tonaufnahmen und Musikproduktionen. Zum Angebot gehören außerdem Gitarren- und Ukulelenunterricht in Berlin für Anfänger und Fortgeschrittene, im Einzelunterricht oder in kleinen Gruppen.</p>",
+      "created_at": "2026-12-07T18:27:33.189Z",
+      "updated_at": "2026-12-07T18:27:33.189Z",
+      "photographs": [
+        {
+          "id": "ac06cd62-eb2c-45e6-92a4-48a2db2b9fdd",
+          "release_id": "986293f6-46c6-476d-9a61-678b3417204a",
+          "label": "Mikrofon — Bogomil Mihaylov / Unsplash · Symbolisches Archivbild",
+          "external_url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "storage_key": "",
+          "original_name": "",
+          "content_type": ""
+        }
+      ]
+    },
+    {
+      "id": "97039969-b4c6-4e2e-b7d9-6ac8c177a6a3",
+      "release_group": "35772846-e78d-4b55-99b7-f0be104c2874",
+      "locale": "es",
+      "headline": "Guitarra y ukelele: un punto de partida para cada alumno",
+      "subheadline": "",
+      "issue_date": "2026-11-28",
+      "dateline": "Berlín",
+      "category": "Formación musical",
+      "embargo_at": "2026-11-27T11:00:00Z",
+      "available_from": "2026-11-28",
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Texto ilustrativo de presentación de servicios. No anuncia plazas, horarios ni nuevos cursos confirmados.</em></p><p>Projectodo ofrece clases de guitarra y ukelele en Berlín para principiantes y estudiantes avanzados, de forma individual o en grupos reducidos. Este ejemplo presenta la enseñanza desde una pregunta cercana: ¿qué le gustaría poder tocar al alumno?</p><p>El punto de partida puede ser un primer acompañamiento, una canción que motive a practicar o una técnica que se quiera desarrollar. Los objetivos y el ritmo de trabajo se conversarían antes de concretar una propuesta de clases.</p>",
+      "contact": "",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo ofrece música en directo para eventos, alquiler de equipos de sonido y servicios de grabación y producción musical. Su oferta incluye también clases de guitarra y ukelele en Berlín para principiantes y estudiantes avanzados, de forma individual o en grupos reducidos.</p>",
+      "created_at": "2026-12-07T18:27:33.204Z",
+      "updated_at": "2026-12-07T18:27:33.204Z",
+      "photographs": []
+    },
+    {
+      "id": "97aab079-46fc-431b-bb08-5c636389a57d",
+      "release_group": "c54449bb-4405-4f4a-9964-e789557c51f3",
+      "locale": "en",
+      "headline": "A meeting point for musical ideas",
+      "subheadline": "A possible collaboration format connecting rehearsal, recording and listening",
+      "issue_date": "2026-11-25",
+      "dateline": "",
+      "category": "Project ideas",
+      "embargo_at": "2026-11-24T11:00:00Z",
+      "available_from": null,
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Illustrative project concept. No partnership, funding arrangement, participating organisation or public event has been agreed.</em></p><p>This sample explores a possible Projectodo announcement about a small collaborative music project. The idea is to follow one musical starting point through three stages: playing it together, recording a working version and listening back to decide what to develop.</p><h2>A concept to discuss</h2><p>The format could create a focused setting for exchanging ideas without promising a finished release. Participants, artistic direction, responsibilities and practical conditions would need to be established before anything was announced publicly.</p><ol><li><strong>Rehearse:</strong> explore the arrangement and identify a manageable musical goal.</li><li><strong>Record:</strong> capture a working reference, if appropriate to the project.</li><li><strong>Listen:</strong> compare intentions with what was heard and agree any next steps.</li></ol><p>The example deliberately leaves names, dates, locations and outcomes open. Its purpose is to test how a project-led story reads alongside straightforward service announcements.</p>",
+      "contact": "",
+      "include_boilerplate": false,
+      "boilerplate_snapshot": "<p>Projectodo brings together live music for events, sound equipment rental, and recording and music production services. It also offers guitar and ukulele lessons in Berlin for beginners and advanced players, with individual and small-group tuition.</p>",
+      "created_at": "2026-12-07T18:27:33.210Z",
+      "updated_at": "2026-12-07T18:27:33.210Z",
+      "photographs": []
+    },
+    {
+      "id": "e87cc7ef-7e4d-4671-afbe-4f4c435429f7",
+      "release_group": "bf973316-acae-4c0f-989a-15a2f8883d2a",
+      "locale": "de",
+      "headline": "Gemeinsam ins Spielen kommen",
+      "subheadline": "Ideenskizze für einen niedrigschwelligen Einstieg mit Gitarre und Ukulele",
+      "issue_date": "2026-11-21",
+      "dateline": "",
+      "category": "Aktivitäten",
+      "embargo_at": "2026-11-20T11:00:00Z",
+      "available_from": "2026-11-21",
+      "available_until": null,
+      "published": true,
+      "body": "<p><em>Unverbindliche Ideenskizze zur Veranschaulichung. Es handelt sich nicht um die Ankündigung eines buchbaren Workshops oder eines feststehenden Termins.</em></p><p>Wie könnte ein gemeinsamer Einstieg in die Musik aussehen? Dieses Beispiel beschreibt einen möglichen Schnuppertermin, bei dem einfache Rhythmen und erste Begleitmuster auf Gitarre oder Ukulele im Mittelpunkt stehen könnten.</p><p>Die Idee wäre, kurze praktische Schritte mit gemeinsamem Ausprobieren zu verbinden. Voraussetzungen, Instrumente, Gruppengröße und Teilnahmebedingungen müssten noch geklärt werden. Mit dieser Skizze sind weder ein Veranstaltungsort noch ein konkretes Angebot verbunden.</p>",
+      "contact": "",
+      "include_boilerplate": true,
+      "boilerplate_snapshot": "<p>Projectodo bietet Live-Musik für Veranstaltungen, den Verleih von Tontechnik sowie Leistungen für Tonaufnahmen und Musikproduktionen. Zum Angebot gehören außerdem Gitarren- und Ukulelenunterricht in Berlin für Anfänger und Fortgeschrittene, im Einzelunterricht oder in kleinen Gruppen.</p>",
+      "created_at": "2026-12-07T18:27:33.216Z",
+      "updated_at": "2026-12-07T18:27:33.216Z",
+      "photographs": []
+    }
+  ],
+  "assets": []
+}

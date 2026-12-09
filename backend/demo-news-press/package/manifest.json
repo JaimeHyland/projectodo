@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "batch_id": "d82814a7-ab48-4a11-a778-9d4156f3cb0d",
+  "data_sha256": "9e8f451d9b72e119973967ddc539eac7d7cc2235a5600ec945fee23703957bcc",
+  "description": "Selective News and Press presentation samples; external-image URLs only",
+  "assets": [],
+  "news": [
+    {
+      "id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+      "headline_en": "Music services, from the first idea to the next step",
+      "published": true,
+      "available_from": "2026-11-23",
+      "available_until": "2027-01-06",
+      "created_at": "2026-12-07T13:14:06.287Z",
+      "images": [
+        {
+          "source_id": 1,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "position": "top",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "source_id": 2,
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-middle/900/600",
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": true
+        },
+        {
+          "source_id": 3,
+          "number": 3,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": {
+        "number": 1,
+        "article_id": "0739c82d-11f4-4069-b8b6-88731bdb7794",
+        "starts_on": "2026-12-05",
+        "ends_on": "2026-12-14"
+      }
+    },
+    {
+      "id": "1a477364-6dc2-46b6-bef7-e09b4430206e",
+      "headline_en": "A small ensemble can change the atmosphere",
+      "published": true,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.364Z",
+      "images": [
+        {
+          "source_id": 4,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-portrait/600/900",
+          "position": "top",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": {
+        "number": 2,
+        "article_id": "1a477364-6dc2-46b6-bef7-e09b4430206e",
+        "starts_on": null,
+        "ends_on": null
+      }
+    },
+    {
+      "id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+      "headline_en": "One musical idea, three ways to develop it",
+      "published": true,
+      "available_from": "2026-12-07",
+      "available_until": "2026-12-07",
+      "created_at": "2026-12-07T13:14:06.382Z",
+      "images": [
+        {
+          "source_id": 5,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-wide/1200/400",
+          "position": "middle",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "source_id": 6,
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "position": "bottom",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": {
+        "number": 3,
+        "article_id": "405efef3-57ff-4a79-973d-7f8ee75b9298",
+        "starts_on": "2026-12-07",
+        "ends_on": "2026-12-07"
+      }
+    },
+    {
+      "id": "b2bcf05c-cfd0-45cd-83d4-75a0cc85deb9",
+      "headline_en": "Before the first take: making a recording brief useful",
+      "published": true,
+      "available_from": "2026-12-06",
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.399Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "3bc44c18-694a-4de7-827c-20940975ba95",
+      "headline_en": "Good sound starts with the setting",
+      "published": true,
+      "available_from": null,
+      "available_until": "2026-12-21",
+      "created_at": "2026-12-07T13:14:06.407Z",
+      "images": [
+        {
+          "source_id": 7,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-portrait/600/900",
+          "position": "top",
+          "alignment": "left",
+          "collapsed": false
+        },
+        {
+          "source_id": 8,
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-wide/1200/400",
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": false
+        },
+        {
+          "source_id": 9,
+          "number": 3,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "49837b7e-8506-486c-8e32-e582121b2fa0",
+      "headline_en": "Planning live music around the occasion",
+      "published": true,
+      "available_from": "2026-12-08",
+      "available_until": "2026-12-28",
+      "created_at": "2026-12-07T13:14:06.422Z",
+      "images": [
+        {
+          "source_id": 10,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "position": "top",
+          "alignment": "right",
+          "collapsed": true
+        },
+        {
+          "source_id": 11,
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": false
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "5640d2c3-740a-4132-a955-7a4585ab8b1a",
+      "headline_en": "A first accompaniment, one step at a time",
+      "published": true,
+      "available_from": "2026-12-14",
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.434Z",
+      "images": [
+        {
+          "source_id": 12,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-small/240/160",
+          "position": "bottom",
+          "alignment": "right",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "993774a0-a050-4827-a66a-974a35583488",
+      "headline_en": "A clear voice needs a clear brief",
+      "published": true,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:14:06.444Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "3c500701-5ca8-41d5-ba09-77d28775763b",
+      "headline_en": "A musical idea worth exploring",
+      "published": false,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.626Z",
+      "images": [],
+      "pin": null
+    },
+    {
+      "id": "188eae55-9d2a-430a-ad87-2b9ddeb9fc28",
+      "headline_en": "Finding a personal starting point on guitar",
+      "published": false,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.642Z",
+      "images": [
+        {
+          "source_id": 13,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "position": "top",
+          "alignment": "left",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    },
+    {
+      "id": "20ce386c-8183-479e-bcd7-98a13a3a74fc",
+      "headline_en": "Playing together, listening differently",
+      "published": false,
+      "available_from": null,
+      "available_until": null,
+      "created_at": "2026-12-07T13:30:34.696Z",
+      "images": [
+        {
+          "source_id": 14,
+          "number": 1,
+          "url": "https://picsum.photos/seed/projectodo-news-top/1000/650",
+          "position": "middle",
+          "alignment": "right",
+          "collapsed": false
+        },
+        {
+          "source_id": 15,
+          "number": 2,
+          "url": "https://picsum.photos/seed/projectodo-news-bottom/1200/700",
+          "position": "bottom",
+          "alignment": "left",
+          "collapsed": true
+        }
+      ],
+      "pin": null
+    }
+  ],
+  "press": [
+    {
+      "id": "52a04e02-85bf-4a26-9bb5-a1a5a1696e2c",
+      "release_group": "ebef2d6c-0281-4bb8-9221-9f6fbccc6778",
+      "locale": "en",
+      "headline": "Projectodo brings music services together",
+      "issue_date": "2026-12-07",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": [
+        {
+          "id": "7631ba50-a1f0-4f65-838d-95f92d3d5432",
+          "url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=max&w=1600&q=85",
+          "label": "Guitar playing — Jefferson Santos / Unsplash · Illustrative stock image"
+        }
+      ]
+    },
+    {
+      "id": "3eba6bdb-97e8-4294-831d-8c87d65fb862",
+      "release_group": "ebef2d6c-0281-4bb8-9221-9f6fbccc6778",
+      "locale": "de",
+      "headline": "Projectodo bündelt Angebote rund um Musik",
+      "issue_date": "2026-12-07",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": [
+        {
+          "id": "4680d866-4c0e-4806-bc1e-f051547a001e",
+          "url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=max&w=1600&q=85",
+          "label": "Gitarrenspiel — Jefferson Santos / Unsplash · Symbolisches Archivbild"
+        }
+      ]
+    },
+    {
+      "id": "bc9d5989-40a5-4877-accd-10c5ecb098e2",
+      "release_group": "f8e9b87a-333a-4124-abae-1cda87a8e313",
+      "locale": "en",
+      "headline": "Small ensembles, a personal atmosphere",
+      "issue_date": "2026-12-05",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": [
+        {
+          "id": "78c76f93-db20-4c2b-83ad-bcc32d9bd549",
+          "url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "label": "Microphone — Bogomil Mihaylov / Unsplash · Illustrative stock image"
+        }
+      ]
+    },
+    {
+      "id": "6d61d250-06f8-4b5c-b717-10d5cb89271d",
+      "release_group": "8e5405a5-0d30-455b-91d0-d2122bcfb4f4",
+      "locale": "es",
+      "headline": "De la primera toma a una idea con forma",
+      "issue_date": "2026-12-03",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": [
+        {
+          "id": "9e4ed4ea-a333-4bd1-b7ee-d3de69dc861a",
+          "url": "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=max&w=1600&q=85",
+          "label": "Estudio de grabación — Caught In Joy / Unsplash · Imagen de archivo ilustrativa"
+        },
+        {
+          "id": "b5f97e63-ed0e-492e-b1a9-b88f9bc0b141",
+          "url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "label": "Micrófono — Bogomil Mihaylov / Unsplash · Imagen de archivo ilustrativa"
+        }
+      ]
+    },
+    {
+      "id": "986293f6-46c6-476d-9a61-678b3417204a",
+      "release_group": "dc1eb0ca-cefc-41e6-b8d9-d6b9c35b50cd",
+      "locale": "de",
+      "headline": "Tontechnik passend zum Anlass planen",
+      "issue_date": "2026-12-01",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": [
+        {
+          "id": "ac06cd62-eb2c-45e6-92a4-48a2db2b9fdd",
+          "url": "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=max&w=1600&q=85",
+          "label": "Mikrofon — Bogomil Mihaylov / Unsplash · Symbolisches Archivbild"
+        }
+      ]
+    },
+    {
+      "id": "97039969-b4c6-4e2e-b7d9-6ac8c177a6a3",
+      "release_group": "35772846-e78d-4b55-99b7-f0be104c2874",
+      "locale": "es",
+      "headline": "Guitarra y ukelele: un punto de partida para cada alumno",
+      "issue_date": "2026-11-28",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": []
+    },
+    {
+      "id": "97aab079-46fc-431b-bb08-5c636389a57d",
+      "release_group": "c54449bb-4405-4f4a-9964-e789557c51f3",
+      "locale": "en",
+      "headline": "A meeting point for musical ideas",
+      "issue_date": "2026-11-25",
+      "published": true,
+      "include_boilerplate": false,
+      "has_snapshot": true,
+      "photos": []
+    },
+    {
+      "id": "e87cc7ef-7e4d-4671-afbe-4f4c435429f7",
+      "release_group": "bf973316-acae-4c0f-989a-15a2f8883d2a",
+      "locale": "de",
+      "headline": "Gemeinsam ins Spielen kommen",
+      "issue_date": "2026-11-21",
+      "published": true,
+      "include_boilerplate": true,
+      "has_snapshot": true,
+      "photos": []
+    }
+  ],
+  "source_public_order_as_of_2026_12_08": [
+    "1a477364-6dc2-46b6-bef7-e09b4430206e",
+    "0739c82d-11f4-4069-b8b6-88731bdb7794",
+    "993774a0-a050-4827-a66a-974a35583488",
+    "49837b7e-8506-486c-8e32-e582121b2fa0",
+    "3bc44c18-694a-4de7-827c-20940975ba95",
+    "b2bcf05c-cfd0-45cd-83d4-75a0cc85deb9"
+  ],
+  "files": [
+    {
+      "path": "data.json",
+      "bytes": 108324,
+      "sha256": "9e8f451d9b72e119973967ddc539eac7d7cc2235a5600ec945fee23703957bcc"
+    },
+    {
+      "path": "demo_transfer.py",
+      "bytes": 16304,
+      "sha256": "d18fc5b52d18d96a3cba23df366586485f609b63fd19b847f81d4fea51ee9b41"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 9022,
+      "sha256": "f59042a0ae558074a424bcac4c34ede6755808506cdd7f7f0153323d7b0e656c"
+    },
+    {
+      "path": "VERIFICATION.txt",
+      "bytes": 3121,
+      "sha256": "038eb7c04aeb1e6c7a4b5486ead594e23878b8bdd447dcf7afe9b944645e6afc"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": null,
+      "note": "Inventory itself; covered by the archive SHA-256 supplied alongside the ZIP."
+    }
+  ]
+}

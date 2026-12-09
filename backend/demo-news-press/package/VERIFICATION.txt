@@ -1,0 +1,49 @@
+ISOLATED VERIFICATION — 8 December 2026
+
+PASS: 12 import/removal tests against disposable PostgreSQL at 127.0.0.1:55439,
+database test_projectodo_demo_transfer. Application settings/.env were not loaded
+for these tests. The test database was dropped and its test server stopped.
+
+Verified:
+- Full transactional import and removal of 11 News and 8 Press records.
+- All 15 News image metadata rows preserved; new target numeric IDs allocated.
+- All 6 Press photo records and language links preserved.
+- Existing target content and a shared external image URL preserved.
+- Existing target administrator used for News ownership; no accounts imported.
+- General company boilerplates, accounts and groups unchanged.
+- News content, publication/display dates, timestamps and public ordering preserved.
+- All Press fields, including immutable publication boilerplate snapshots, preserved.
+- Same-receipt and new-receipt duplicate imports refused.
+- News UUID, Press UUID, Press language-group and Press photo UUID conflicts refused.
+- Occupied News pin slots, including expired assignments, never displaced.
+- Simulated mid-import and receipt-write failures rolled back all data and pins.
+- Preview operations made no changes.
+- Off-host receipt output accepted back for cleanup, including UTF-8 BOM handling.
+- Wrong-database receipt and unauthorized administrator rejected.
+- Changed samples stopped the entire removal before deleting anything.
+- Repeated completed removal was harmless.
+- Package checksum mismatch and unexpected ownership/account fields rejected.
+
+PASS: all 19 imported examples serialized and rendered through the existing React
+News/Press components without opening browser pages. English placeholder copy was
+absent; body sections, images, links and Press PDF links rendered.
+PASS: offline package inspection and Python undefined-name/syntax error checks.
+
+Local source preservation assertions passed when replacing English copy:
+German/Spanish unchanged; image identities, URLs, positions, alignments, collapsed
+selections, publication, pins and all timestamps unchanged. Only English headlines,
+existing subheadlines, bodies and three placeholder image-alt strings were updated.
+No News/Press application code, permissions or models were modified in this task.
+
+No production connection, storage access, import, removal, commit, push or deployment
+was performed. Live execution remains the operator's separate reviewed action.
+
+OPERATIONAL LIMITS
+This is the reviewed external-images-only package, not a generic fixture importer.
+No local image binaries exist in the selected records, so none need storage writes
+or cleanup. External URLs remain dependent on their existing external hosts.
+Dates are exact historical source values; drafts/expired/future News examples stay
+in those states. German/Spanish News placeholders remain as requested/reportable.
+Keep the target import receipt durably off-host, especially on ephemeral hosting.
+Do not delete or overwrite live content to bypass an import collision or busy pin.
+No force-removal mode exists for samples edited after import; review them first.

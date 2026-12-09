@@ -1,8 +1,12 @@
 from django.urls import path
 
 from . import views
+from . import calendar
 
 urlpatterns = [
+    path("calendar/access/", calendar.calendar_access),
+    path("calendar/entries/", calendar.calendar_entries),
+    path("calendar/filters/", calendar.calendar_filters),
     path("public/", views.public_courses_view),
     path("public/<int:course_id>/", views.public_course_lessons_view),
     path("meetings/<int:meeting_id>/", views.admin_resolve_meeting_view),

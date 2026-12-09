@@ -1,0 +1,11 @@
+{
+  "title": "Calendario", "timezone": "Todas las horas corresponden a la hora local de Europe/Berlin.",
+  "teacher": "Profesor/a", "participant": "Participante", "course": "Curso", "location": "Lugar",
+  "all": "Todos", "loading": "Cargando clases…", "empty": "No hay clases en este período.",
+  "error": "No se pudo cargar el calendario.", "denied": "Ya no tiene acceso a este calendario. Vuelva a iniciar sesión si es necesario.",
+  "retry": "Volver a intentar", "cancelled": "Cancelada", "unassigned": "Sin asignar",
+  "participants": "Participantes", "myParticipation": "Usted participa en esta clase.",
+  "details": "Detalles de la clase", "close": "Cerrar detalles", "today": "Hoy",
+  "month": "Mes", "week": "Semana", "day": "Día", "list": "Lista",
+  "previous": "Período anterior", "next": "Período siguiente"
+}
